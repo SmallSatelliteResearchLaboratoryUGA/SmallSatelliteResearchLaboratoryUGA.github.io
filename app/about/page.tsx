@@ -164,10 +164,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-[#050508] pointer-events-none" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(186,12,47,0.25),transparent_60%)] pointer-events-none" />
         <div className="relative z-10 max-w-4xl">
-          <p className="text-sm md:text-base uppercase tracking-[0.3em] text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.7)] mb-4 animate-in fade-in slide-in-from-top-4 duration-1000 fill-mode-both">
-            Meet the Team
-          </p>
-          <h1 className="text-5xl md:text-7xl mb-6 leading-tight animate-in fade-in slide-in-from-top-8 duration-1000 fill-mode-both">
+          <h1 className="text-5xl md:text-7xl mb-6 leading-tight uppercase tracking-[0.15em] text-[#ff2d5c] [text-shadow:0_0_14px_rgba(255,45,92,0.75)] animate-in fade-in slide-in-from-top-8 duration-1000 fill-mode-both">
             Who We Are
           </h1>
           <p className="text-lg md:text-xl text-white/80 leading-8 max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300 fill-mode-both">
@@ -227,7 +224,7 @@ export default function AboutPage() {
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-8">
-                <h2 className="text-2xl md:text-3xl mb-6 text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)]">
+                <h2 className="text-2xl md:text-3xl mb-6 text-white [text-shadow:0_0_10px_rgba(255,255,255,0.6)]">
                   We continue to fulfill UGA mission goals by:
                 </h2>
                 <ol className="space-y-4 text-white/85 leading-7">
@@ -261,7 +258,7 @@ export default function AboutPage() {
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
-                <h3 className="text-sm uppercase tracking-[0.25em] text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
+                <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
                   Principal Investigator
                 </h3>
                 <div className="flex justify-center flex-wrap gap-4">
@@ -271,7 +268,7 @@ export default function AboutPage() {
                 </div>
               </div>
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
-                <h3 className="text-sm uppercase tracking-[0.25em] text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
+                <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
                   Lab Manager
                 </h3>
                 <div className="flex justify-center flex-wrap gap-4">
@@ -324,12 +321,12 @@ export default function AboutPage() {
                 <>
                   {leaders.length > 0 && (
                     <>
-                      <h3 className="text-sm uppercase tracking-[0.25em] text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
+                      <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
                         Leadership
                       </h3>
                       <MemberGrid members={leaders} />
                       <div className="h-px bg-white/10 my-8" />
-                      <h3 className="text-sm uppercase tracking-[0.25em] text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
+                      <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
                         Members
                       </h3>
                       <MemberGrid members={members} />

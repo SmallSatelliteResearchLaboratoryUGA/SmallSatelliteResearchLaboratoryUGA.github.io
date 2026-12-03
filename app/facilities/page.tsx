@@ -176,7 +176,7 @@ function FeatureRow({
         />
       </div>
       <div className="md:w-1/3 flex flex-col justify-center">
-        <h2 className="text-2xl md:text-3xl mb-4 text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)]">
+        <h2 className="text-2xl md:text-3xl mb-4 text-white">
           {feature.title}
         </h2>
         <div className="text-white/85 leading-7 [&_a]:text-[#ff2d5c] [&_a]:underline [&_a:hover]:text-white [&_a:hover]:[text-shadow:0_0_10px_rgba(255,45,92,0.9)] [&_a]:transition">
@@ -201,7 +201,7 @@ function MiniCard({ feature }: { feature: MiniFeature }) {
         />
       </div>
       <div className="p-5 md:p-6 flex-1">
-        <h3 className="text-xl md:text-2xl mb-3 text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)]">
+        <h3 className="text-xl md:text-2xl mb-3 text-white">
           {feature.title}
         </h3>
         <div className="text-white/85 leading-7 text-sm md:text-base [&_a]:text-[#ff2d5c] [&_a]:underline [&_a:hover]:text-white [&_a:hover]:[text-shadow:0_0_10px_rgba(255,45,92,0.9)] [&_a]:transition">
@@ -218,10 +218,7 @@ export default function FacilitiesPage() {
       <section className="min-h-[calc(100vh-76px)] flex items-center justify-center relative overflow-hidden text-center border-b border-white/10 px-4 py-24">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(186,12,47,0.18),transparent_60%)] pointer-events-none" />
         <div className="relative z-10 max-w-4xl">
-          <p className="text-sm md:text-base uppercase tracking-[0.3em] text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.7)] mb-4 animate-in fade-in slide-in-from-top-4 duration-1000 fill-mode-both">
-            Facilities & Capabilities
-          </p>
-          <h1 className="text-5xl md:text-7xl mb-6 leading-tight animate-in fade-in slide-in-from-top-8 duration-1000 fill-mode-both">
+          <h1 className="text-5xl md:text-7xl mb-6 leading-tight uppercase tracking-[0.15em] text-[#ff2d5c] [text-shadow:0_0_14px_rgba(255,45,92,0.75)] animate-in fade-in slide-in-from-top-8 duration-1000 fill-mode-both">
             The SSRL Lab
           </h1>
           <p className="text-lg md:text-xl text-white/80 leading-8 max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300 fill-mode-both">

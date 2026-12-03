@@ -41,6 +41,41 @@ export default function HeroSection() {
   return (
     <section className="min-h-[calc(100vh-76px)] flex items-center justify-center relative overflow-hidden text-center border-b border-white/10">
       <style jsx>{`
+        .steel-title {
+          color: transparent;
+          -webkit-background-clip: text;
+          background-clip: text;
+          background-image:
+            /* fine brushed grain */
+            repeating-linear-gradient(
+              90deg,
+              rgba(255, 255, 255, 0.07) 0px,
+              rgba(0, 0, 0, 0.1) 1px,
+              rgba(255, 255, 255, 0) 2px,
+              rgba(0, 0, 0, 0.06) 3px
+            ),
+            /* horizontal sheen sweeping across the plate */
+            linear-gradient(
+              100deg,
+              rgba(255, 255, 255, 0) 25%,
+              rgba(255, 255, 255, 0.4) 50%,
+              rgba(255, 255, 255, 0) 75%
+            ),
+            /* banded steel body, bright top edge, dark mid, cool lower tone */
+            linear-gradient(
+              180deg,
+              #f4f7fa 0%,
+              #aab4bf 28%,
+              #5d6772 52%,
+              #8f9aa6 70%,
+              #cfd6de 86%,
+              #7b8590 100%
+            );
+          background-size: 100% 100%, 100% 100%, 100% 100%;
+          filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.25))
+            drop-shadow(0 3px 6px rgba(0, 0, 0, 0.8))
+            drop-shadow(0 0 18px rgba(120, 170, 220, 0.25));
+        }
         @keyframes orbit {
           from {
             transform: rotate(0deg) translateX(var(--radius)) rotate(0deg);
@@ -54,7 +89,7 @@ export default function HeroSection() {
       <div ref={containerRef} className="absolute inset-0 z-[1]" />
 
       <div className="relative z-10 px-4 flex flex-col items-center">
-        <h1 className="text-5xl md:text-8xl mb-8 leading-tight animate-in fade-in slide-in-from-top-8 duration-1000 fill-mode-both">
+        <h1 className="steel-title text-5xl md:text-8xl mb-8 leading-tight animate-in fade-in slide-in-from-top-8 duration-1000 fill-mode-both">
           Welcome to SSRL
         </h1>
         <img
@@ -66,7 +101,7 @@ export default function HeroSection() {
           href="https://estore.uga.edu/C27063_ustores/web/store_main.jsp?STOREID=690&SINGLESTORE=true"
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-8 px-8 py-4 text-lg md:text-xl rounded-full bg-transparent border-2 border-white text-white font-semibold tracking-wide hover:bg-[#BA0C2F] hover:text-white hover:shadow-[0_0_25px_rgba(186,12,47,0.5)] hover:-translate-y-[1px] transition-all animate-in fade-in slide-in-from-bottom-8 duration-200 fill-mode-both"
+          className="mt-8 px-6 py-3 text-base md:text-lg rounded-full bg-transparent border-2 border-white text-white font-semibold tracking-wide hover:border-[#ff2d5c] hover:text-[#ff2d5c] hover:[text-shadow:0_0_10px_rgba(255,45,92,0.7)] hover:shadow-[0_0_14px_rgba(255,45,92,0.55),inset_0_0_10px_rgba(255,45,92,0.25)] hover:-translate-y-[1px] transition-all animate-in fade-in slide-in-from-bottom-8 duration-200 fill-mode-both"
         >
           NEW MERCH STORE!
         </a>
