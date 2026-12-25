@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      revision: ${{ steps.directory.outputs.revision }}
     steps:
       - uses: actions/checkout@v4
 
@@ -28,6 +30,12 @@ jobs:
       - uses: actions/configure-pages@v5
 
       - run: npm ci
+      - name: Download the member list
+        id: directory
+        env:
+          DASHBOARD_CLIENT_ID: ${{ secrets.DASHBOARD_CLIENT_ID }}
+          DASHBOARD_CLIENT_SECRET: ${{ secrets.DASHBOARD_CLIENT_SECRET }}
+        run: node scripts/fetch-directory.mjs
       - run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
@@ -43,3 +51,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # If only this step fails, the site is live but the dashboard still says it isn't.
+      - name: Tell the dashboard what is live
+        env:
+          DASHBOARD_CLIENT_ID: ${{ secrets.DASHBOARD_CLIENT_ID }}
+          DASHBOARD_CLIENT_SECRET: ${{ secrets.DASHBOARD_CLIENT_SECRET }}
+          REVISION: ${{ needs.build.outputs.revision }}
+        run: |
+          status=$(curl --silent --show-error --retry 3 --max-time 30 --output /dev/null --write-out '%{http_code}' \
+            -H "CF-Access-Client-Id: $DASHBOARD_CLIENT_ID" \
+            -H "CF-Access-Client-Secret: $DASHBOARD_CLIENT_SECRET" \
+            -H "Content-Type: application/json" \
+            -d "{\"revision\": $REVISION}" \
+            https://dashboard.ssrl-dashboard.workers.dev/api/published)
+          echo "The dashboard answered $status"
+          test "$status" = 200
