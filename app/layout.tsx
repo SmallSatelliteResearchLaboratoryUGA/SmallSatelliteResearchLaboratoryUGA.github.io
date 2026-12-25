@@ -3,6 +3,7 @@ import { Montserrat, Lato, Armata, Geist, Merriweather_Sans, Oswald } from "next
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import ConditionalFooter from "./components/ConditionalFooter";
+import { content } from "@/lib/site-content";
 import { cn } from "@/lib/utils";
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
@@ -54,7 +55,7 @@ export default function RootLayout({
       className={cn("h-full", "antialiased", montserrat.variable, lato.variable, armata.variable, merriweatherSans.variable, oswald.variable, "font-sans", geist.variable)}
     >
       <body>
-        <Navbar />
+        <Navbar applyLink={content.apply.link} />
         <main>{children}</main>
         <ConditionalFooter />
       </body>

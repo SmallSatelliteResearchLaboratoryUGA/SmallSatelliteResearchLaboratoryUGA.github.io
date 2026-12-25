@@ -8,11 +8,12 @@ import JoinSection from "@/app/components/home/JoinSection";
 import SectionDivider from "@/app/components/home/SectionDivider";
 import FadeInSection from "@/app/components/home/FadeInSection";
 import Footer from "@/app/components/Footer";
+import { content } from "@/lib/site-content";
 
 export default function Page() {
   return (
     <div className="bg-[#050508] text-white overflow-x-clip">
-      <HeroSection />
+      <HeroSection {...content.homeHero} />
       <SectionDivider />
       <FadeInSection>
         <MissionSection />
@@ -23,7 +24,7 @@ export default function Page() {
       </FadeInSection>
       <SectionDivider />
       <FadeInSection>
-        <StatsSection />
+        <StatsSection stats={content.homeStats.stats} />
       </FadeInSection>
       <SectionDivider />
       <FadeInSection>
@@ -31,7 +32,7 @@ export default function Page() {
       </FadeInSection>
       <SectionDivider />
       <FadeInSection>
-        <ComponentsSection />
+        <ComponentsSection {...content.homeAnatomy} />
       </FadeInSection>
       <SectionDivider />
       <FadeInSection>

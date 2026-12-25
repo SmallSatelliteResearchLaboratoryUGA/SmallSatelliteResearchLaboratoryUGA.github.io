@@ -1,17 +1,23 @@
 #!/usr/bin/env node
-// Downloads the member list and photos from the SSRL dashboard before a build.
+// Downloads the member list, page content and files from the SSRL dashboard before a build.
 // Any problem stops the build, which leaves the live site as it was.
 //
 // In GitHub Actions: node scripts/fetch-directory.mjs
 //   needs DASHBOARD_CLIENT_ID and DASHBOARD_CLIENT_SECRET (a Cloudflare Access service token)
 // On your computer:  node scripts/fetch-directory.mjs --sample
-//   writes made-up people, unless a member list is already there (npm run dev does this)
+//   writes made-up people and the sample page content, unless they are already there
+//   (npm run dev and npm run build do this)
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 
 const DASHBOARD = process.env.DASHBOARD_URL ?? "https://dashboard.ssrl-dashboard.workers.dev";
-const LIST_FILE = "public/json/directory.json"; // both are ignored by Git
+// Git ignores everything written here.
+const LIST_FILE = "public/json/directory.json";
+const CONTENT_FILE = "content/site.json";
+const CONTENT_SAMPLE = "content/site.sample.json";
+const UPLOAD_DIR = "public/uploads"; // pictures and PDFs added in the dashboard
+const UPLOAD_SIZE = 1200;
 const PHOTO_DIR = "public/images/members";
 const PHOTO_SIZE = 480; // cards show photos at up to 160px; this stays sharp on dense screens
 const DOWNLOADS_AT_ONCE = 6;
@@ -60,12 +66,66 @@ function check(list) {
   if (!everyone(list).every(isPerson)) throw new Error("Someone in the member list has a missing name or an unsafe link.");
 }
 
+// Pages would break without these, so a missing block or a malformed list stops the build.
+function checkContent(content) {
+  const sample = JSON.parse(fs.readFileSync(CONTENT_SAMPLE, "utf8"));
+  const sameShape = (value, like) =>
+    Array.isArray(like)
+      ? Array.isArray(value) && value.every((entry) => like.length === 0 || sameShape(entry, like[0]))
+      : typeof like === "object"
+        ? typeof value === "object" && value !== null && Object.keys(like).every((key) => sameShape(value[key], like[key]))
+        : typeof value === typeof like;
+  for (const key of Object.keys(sample)) {
+    if (!sameShape(content?.[key], sample[key])) throw new Error(`The page content from the dashboard is missing or malformed: ${key}`);
+  }
+}
+
+const LINK_FIELDS = ["link", "licenseLink", "buttonLink", "document", "image", "video"];
+const UPLOAD = /^[0-9a-f-]{36}\.(jpg|pdf)$/;
+
+// Calls change(value, key) for every piece of text, and stores what it returns.
+async function mapText(value, change) {
+  for (const [key, entry] of Object.entries(value)) {
+    if (typeof entry === "string") value[key] = await change(entry, key);
+    else if (typeof entry === "object" && entry !== null) await mapText(entry, change);
+  }
+}
+
+async function downloadContent(content, sharp) {
+  checkContent(content);
+  fs.rmSync(UPLOAD_DIR, { recursive: true, force: true });
+  fs.mkdirSync(UPLOAD_DIR, { recursive: true });
+  let saved = 0;
+  let missing = 0;
+  await mapText(content, async (text, key) => {
+    if (!LINK_FIELDS.includes(key) || !text) return text;
+    if (!UPLOAD.test(text)) {
+      if (!isSafeLink(text)) throw new Error("The page content has an unsafe link.");
+      return text;
+    }
+    const upload = await get(`/api/photos/${text}`);
+    if (!upload) {
+      missing++;
+      return "";
+    }
+    const bytes = Buffer.from(await upload.arrayBuffer());
+    const file = text.replace(/\.jpg$/, ".webp");
+    if (file === text) fs.writeFileSync(path.join(UPLOAD_DIR, file), bytes);
+    else await sharp(bytes).resize(UPLOAD_SIZE, UPLOAD_SIZE, { fit: "inside", withoutEnlargement: true }).webp({ quality: 82 }).toFile(path.join(UPLOAD_DIR, file));
+    saved++;
+    return `/uploads/${file}`;
+  });
+  fs.writeFileSync(CONTENT_FILE, JSON.stringify(content));
+  console.log(`Page content: ${saved} uploaded files (${missing} missing).`);
+}
+
 async function download() {
   const { default: sharp } = await import("sharp");
   const response = await get("/api/export");
   if (!response) throw new Error("The dashboard has no member list at /api/export.");
-  const list = await response.json();
+  const { content, ...list } = await response.json();
   check(list);
+  await downloadContent(content, sharp);
 
   fs.rmSync(PHOTO_DIR, { recursive: true, force: true });
   fs.mkdirSync(PHOTO_DIR, { recursive: true });
@@ -98,6 +158,7 @@ async function download() {
 }
 
 function writeSample() {
+  if (!fs.existsSync(CONTENT_FILE)) fs.copyFileSync(CONTENT_SAMPLE, CONTENT_FILE);
   if (fs.existsSync(LIST_FILE)) return;
   const person = (name, role = null) => ({ name, role, photo: null, link: null });
   const list = {
