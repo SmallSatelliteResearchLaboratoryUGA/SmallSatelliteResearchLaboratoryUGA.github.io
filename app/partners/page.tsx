@@ -1,81 +1,9 @@
 import Image from "next/image";
 import { StarfieldBackground } from "@/components/ui/starfield";
 import SectionDivider from "@/app/components/home/SectionDivider";
+import { content, type Partner } from "@/lib/site-content";
 
-interface Partner {
-  name: string;
-  description: string;
-  image: string;
-  href: string;
-}
-
-const partners: Partner[] = [
-  {
-    name: "NASA AMES",
-    description:
-      "We have a space act agreement with NASA Ames for testing our Cubesats.",
-    image: "/images/logos/color-ames.png",
-    href: "https://www.nasa.gov/ames",
-  },
-  {
-    name: "NASA USIP",
-    description: "Funding agency for the SPOC mission.",
-    image: "/images/logos/nasa_logo.png",
-    href: "https://ntrs.nasa.gov/citations/20190028944",
-  },
-  {
-    name: "University Nanosat Program",
-    description: "Project partner for the MOCI mission.",
-    image: "/images/logos/unp_logo3.png",
-    href: "http://prs.afrl.kirtland.af.mil/UNP/",
-  },
-  {
-    name: "AFRL",
-    description: "Funding Agency for MOCI.",
-    image: "/images/logos/air_force_logo.png",
-    href: "http://www.af.mil/About-Us/Fact-Sheets/Display/Article/104463/air-force-research-laboratory/",
-  },
-  {
-    name: "Georgia Space Consortium",
-    description: "Project Partner for the SPOC mission.",
-    image: "/images/logos/GSGC_Logo.png",
-    href: "https://gasgc.org/wp/",
-  },
-  {
-    name: "Georgia Space Working Group",
-    description:
-      "SSRL works with the space working group to help with the overall vision of Georgias role in the aerospace community.",
-    image: "/images/logos/GAlogo.aerospace.jpg",
-    href: "http://www.georgia.org/business-resources/georgia-centers-of-innovation/center-innovation-aerospace/",
-  },
-  {
-    name: "AGI",
-    description: "provides software for students to use in course work.",
-    image: "/images/logos/AGI_logo_Horiz.png",
-    href: "https://www.agi.com/home",
-  },
-  {
-    name: "Georgia Sea Grant",
-    description:
-      "Project partner with SPOC to help with insitu data collection on Sapelo Island.",
-    image: "/images/logos/seagrant.png",
-    href: "http://gacoast.uga.edu/",
-  },
-  {
-    name: "Johns Hopkins APL",
-    description:
-      "SSRL is working with APL on advancing advanced processors in the space environment",
-    image: "/images/logos/realjhapl.jpg",
-    href: "https://www.jhuapl.edu/",
-  },
-  {
-    name: "SpaceWorks",
-    description:
-      "SSRL is working with SpaceWorks in developing new and innovative space system solutions",
-    image: "/images/logos/SpaceWorks.png",
-    href: "https://www.spaceworks.aero/",
-  },
-];
+const { partners } = content;
 
 function PartnerCard({
   partner,
@@ -84,11 +12,9 @@ function PartnerCard({
   partner: Partner;
   className?: string;
 }) {
-  const isExternal = partner.image.startsWith("http");
-
   return (
     <a
-      href={partner.href}
+      href={partner.link}
       target="_blank"
       rel="noopener noreferrer"
       className={`cursor-pointer block no-underline group w-[250px] h-[350px] ${className}`}
@@ -107,21 +33,13 @@ function PartnerCard({
           }}
         >
           <div className="relative w-full h-full">
-            {isExternal ? (
-              <img
-                src={partner.image}
-                alt={partner.name}
-                className="w-full h-full object-contain"
-              />
-            ) : (
-              <Image
-                src={partner.image}
-                alt={partner.name}
-                fill
-                className="object-contain"
-                unoptimized
-              />
-            )}
+            <Image
+              src={partner.image}
+              alt={partner.name}
+              fill
+              className="object-contain"
+              unoptimized
+            />
           </div>
         </div>
 
@@ -160,8 +78,7 @@ export default function PartnersPage() {
               Partners & Affiliates
             </h1>
             <p className="text-lg md:text-xl text-white/85 leading-8 max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300 fill-mode-both">
-              SSRL would not exist without the agencies, programs, and
-              organizations that fund, host, and collaborate with us. Thank you.
+              {content.partnersPage.intro}
             </p>
           </div>
         </section>
@@ -181,7 +98,7 @@ export default function PartnersPage() {
             <div className="grid grid-cols-1 md:grid-cols-[repeat(3,250px)] gap-8 justify-center">
               {partners.map((partner, index) => (
                 <PartnerCard
-                  key={partner.name}
+                  key={`${partner.name}-${index}`}
                   partner={partner}
                   className={
                     index === partners.length - 1 && partners.length % 3 === 1

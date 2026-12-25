@@ -40,6 +40,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# member list and photos, downloaded by scripts/fetch-directory.mjs
+# downloaded by scripts/fetch-directory.mjs
+/content/site.json
+/public/uploads/
 /public/json/directory.json
 /public/images/members/

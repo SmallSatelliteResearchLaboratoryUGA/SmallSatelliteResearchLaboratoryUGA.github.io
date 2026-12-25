@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import type { Hero } from "@/lib/site-content";
 
-export default function HeroSection() {
+export default function HeroSection({ title, buttonText, buttonLink }: Hero) {
   const containerRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
@@ -90,21 +91,23 @@ export default function HeroSection() {
 
       <div className="relative z-10 px-4 flex flex-col items-center">
         <h1 className="steel-title text-5xl md:text-8xl mb-8 leading-tight animate-in fade-in slide-in-from-top-8 duration-1000 fill-mode-both">
-          Welcome to SSRL
+          {title}
         </h1>
         <img
           src="/images/logos/ssrl_logo_long-new.png"
           alt="UGA Small Satellite Research Laboratory"
           className="w-[320px] max-w-full md:w-[520px] animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300 fill-mode-both"
         />
-        <a
-          href="https://estore.uga.edu/C27063_ustores/web/store_main.jsp?STOREID=690&SINGLESTORE=true"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-8 px-6 py-3 text-base md:text-lg rounded-full bg-transparent border-2 border-white text-white font-semibold tracking-wide hover:border-[#ff2d5c] hover:text-[#ff2d5c] hover:[text-shadow:0_0_10px_rgba(255,45,92,0.7)] hover:shadow-[0_0_14px_rgba(255,45,92,0.55),inset_0_0_10px_rgba(255,45,92,0.25)] hover:-translate-y-[1px] transition-all animate-in fade-in slide-in-from-bottom-8 duration-200 fill-mode-both"
-        >
-          NEW MERCH STORE!
-        </a>
+        {buttonText && buttonLink && (
+          <a
+            href={buttonLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 px-6 py-3 text-base md:text-lg rounded-full bg-transparent border-2 border-white text-white font-semibold tracking-wide hover:border-[#ff2d5c] hover:text-[#ff2d5c] hover:[text-shadow:0_0_10px_rgba(255,45,92,0.7)] hover:shadow-[0_0_14px_rgba(255,45,92,0.55),inset_0_0_10px_rgba(255,45,92,0.25)] hover:-translate-y-[1px] transition-all animate-in fade-in slide-in-from-bottom-8 duration-200 fill-mode-both"
+          >
+            {buttonText}
+          </a>
+        )}
       </div>
     </section>
   );

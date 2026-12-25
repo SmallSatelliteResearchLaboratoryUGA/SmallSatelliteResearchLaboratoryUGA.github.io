@@ -10,7 +10,7 @@ The official website for the [Small Satellite Research Laboratory](https://small
 
 ## For Lab Admins
 
-You don't need to touch this repo or any code. Members, alumni, teams and photos are edited in the [member dashboard](https://dashboard.ssrl-dashboard.workers.dev). Ask the lab manager for access.
+You don't need to touch this repo or any code. Members, alumni, teams, outreach events, publications, software, partners, history, the Apply link and the home page's text are edited in the [member dashboard](https://dashboard.ssrl-dashboard.workers.dev). Ask the lab manager for access.
 
 ## For Developers
 
@@ -37,11 +37,11 @@ app/              # Next.js App Router (React Server Components + Client Compone
 
 public/
 ├── images/       # Photos, logos, backgrounds
-├── json/         # media.json, etc. (directory.json is downloaded, not committed)
+├── json/         # media.json (directory.json is downloaded, not committed)
 └── CNAME         # Custom domain config
 
 scripts/
-└── fetch-directory.mjs # Downloads the member list and photos from the dashboard
+└── fetch-directory.mjs # Downloads the members, page content and files from the dashboard
 
 .github/workflows/
 ├── deploy.yml    # Builds static export, deploys to GitHub Pages (triggers on push to development)
@@ -65,7 +65,7 @@ scripts/
 ### Deployment
 
 Pushes to `development` trigger [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which:
-1. Downloads the member list and photos from the dashboard
+1. Downloads the members, page content and files from the dashboard
 2. Runs `npm run build` (static export)
 3. Uploads `out/` to GitHub Pages
 4. Tells the dashboard which version of the list is live
@@ -73,6 +73,12 @@ Pushes to `development` trigger [`.github/workflows/deploy.yml`](.github/workflo
 The site is configured for static export (`output: "export"` in [next.config.ts](next.config.ts)), so there is no server runtime. Images are unoptimized for GitHub Pages compatibility.
 
 GitHub Pages source must be set to "GitHub Actions" in repo settings (Settings → Pages). The custom domain `smallsat.uga.edu` is configured via [public/CNAME](public/CNAME).
+
+### Page Content
+
+The text, links and files on the Home, Outreach, Publications, Software, Partners and Founding & History pages, and every Apply link, are edited in the dashboard. A deploy writes them to `content/site.json`, which isn't committed, and pages read it through [lib/site-content.ts](lib/site-content.ts).
+
+`content/site.sample.json` is only for local development. Editing it doesn't change the live site. If you add a field to the dashboard's `lib/content.ts`, add it to the sample and to `lib/site-content.ts` too: builds check that the content has everything the sample has.
 
 ### Team & Alumni Data
 

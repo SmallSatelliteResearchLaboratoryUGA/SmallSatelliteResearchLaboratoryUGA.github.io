@@ -1,14 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-
-const stats = [
-  { value: 300, suffix: "+", label: "Undergraduate lab members since 2016" },
-  { value: 16, suffix: "", label: "High school interns" },
-  { value: 150, suffix: "+", label: "Jobs and internships secured" },
-  { value: 1500, suffix: "+", label: "K–12 students reached" },
-  { value: 100, suffix: "+", label: "Papers, posters, and presentations" },
-];
+import type { Stat } from "@/lib/site-content";
 
 const DURATION_MS = 2400;
 
@@ -38,7 +31,7 @@ function AnimatedNumber({ target, start }: { target: number; start: boolean }) {
   return <>{value.toLocaleString()}</>;
 }
 
-export default function StatsSection() {
+export default function StatsSection({ stats }: { stats: Stat[] }) {
   const sectionRef = useRef<HTMLElement | null>(null);
   const [started, setStarted] = useState(false);
 
@@ -70,9 +63,9 @@ export default function StatsSection() {
       className="py-24 flex flex-col justify-center items-center text-center px-4 scroll-mt-10"
     >
       <div className="max-w-6xl mx-auto w-full">
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 md:gap-6">
-          {stats.map((stat) => (
-            <div key={stat.label} className="flex flex-col items-center">
+        <div className="flex flex-wrap justify-center gap-y-8 md:gap-y-6">
+          {stats.map((stat, i) => (
+            <div key={i} className="flex w-1/2 flex-col items-center px-3 md:w-1/5">
               <div className="text-4xl md:text-6xl font-semibold text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.9),0_0_20px_rgba(186,12,47,0.6)] tabular-nums">
                 <AnimatedNumber target={stat.value} start={started} />
                 {stat.suffix}

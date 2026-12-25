@@ -1,18 +1,6 @@
-"use client";
-
-import { useEffect, useState } from "react";
 import FadeInSection from "@/app/components/home/FadeInSection";
 import SectionDivider from "@/app/components/home/SectionDivider";
-
-interface OutreachEvent {
-  title: string;
-  date: string;
-  location: string;
-  age: string;
-  studentAmount: string;
-  img: string;
-  description: string;
-}
+import { content, type OutreachEvent } from "@/lib/site-content";
 
 function MetaPill({ label, value }: { label: string; value: string }) {
   return (
@@ -26,41 +14,35 @@ function MetaPill({ label, value }: { label: string; value: string }) {
 }
 
 function EventCard({ event }: { event: OutreachEvent }) {
-  const imgSrc = event.img.startsWith("/") ? event.img : `/${event.img}`;
-
   return (
     <article className="group flex flex-col md:flex-row gap-6 md:gap-8 p-6 md:p-8 rounded-2xl border border-white/10 bg-white/[0.03] hover:border-[rgba(255,45,92,0.4)] hover:bg-white/[0.05] transition duration-300">
-      <div
-        className="w-full md:w-[260px] h-[200px] md:h-[220px] shrink-0 rounded-xl bg-cover bg-center bg-no-repeat border border-white/10 transition duration-500 group-hover:scale-[1.02]"
-        style={{ backgroundImage: `url(${imgSrc})` }}
-        role="img"
-        aria-label={event.title}
-      />
+      {event.image && (
+        <div
+          className="w-full md:w-[260px] h-[200px] md:h-[220px] shrink-0 rounded-xl bg-cover bg-center bg-no-repeat border border-white/10 transition duration-500 group-hover:scale-[1.02]"
+          style={{ backgroundImage: `url("${event.image}")` }}
+          role="img"
+          aria-label={event.title}
+        />
+      )}
 
       <div className="flex-1 min-w-0 text-left">
         <h3 className="text-2xl md:text-3xl mb-4 leading-tight">{event.title}</h3>
 
         <div className="flex flex-wrap gap-2 mb-5">
           <MetaPill label="Date" value={event.date} />
-          <MetaPill label="Location" value={event.location} />
-          <MetaPill label="Age" value={event.age} />
-          <MetaPill label="Students" value={event.studentAmount} />
+          {event.location && <MetaPill label="Location" value={event.location} />}
+          {event.age && <MetaPill label="Age" value={event.age} />}
+          {event.students && <MetaPill label="Students" value={event.students} />}
         </div>
 
-        <p className="text-white/80 leading-7">{event.description}</p>
+        <p className="whitespace-pre-line text-white/80 leading-7">{event.description}</p>
       </div>
     </article>
   );
 }
 
 export default function OutreachPage() {
-  const [events, setEvents] = useState<OutreachEvent[]>([]);
-
-  useEffect(() => {
-    fetch("/json/outreach.json")
-      .then((res) => res.json())
-      .then((data) => setEvents(data.events));
-  }, []);
+  const events = content.outreach;
 
   return (
     <div className="bg-[#050508] text-white overflow-x-clip">
@@ -71,9 +53,7 @@ export default function OutreachPage() {
             Outreach Events
           </h1>
           <p className="text-lg md:text-xl text-white/80 leading-8 max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300 fill-mode-both">
-            From elementary classrooms to university workshops, SSRL brings the
-            excitement of space exploration to students of every age across
-            Georgia.
+            {content.outreachPage.intro}
           </p>
         </div>
       </section>
@@ -83,7 +63,7 @@ export default function OutreachPage() {
       <section className="py-20 px-4">
         <div className="max-w-6xl mx-auto">
           {events.length === 0 ? (
-            <p className="text-center text-white/60">Loading events…</p>
+            <p className="text-center text-white/60">No events yet.</p>
           ) : (
             <div className="flex flex-col gap-8">
               {events.map((event, i) => (

@@ -1,0 +1,1752 @@
+{
+ "outreachPage": {
+  "intro": "From elementary classrooms to university workshops, SSRL brings the excitement of space exploration to students of every age across Georgia."
+ },
+ "outreach": [
+  {
+   "title": "UGA Hacks Antenna Workshop",
+   "date": "October 22nd, 2023",
+   "location": "University of Georgia",
+   "age": "Undergraduate Students",
+   "students": "20",
+   "image": "/images/documents/thumbnails/UGAHacksAntenna.png",
+   "description": "Led by Nathaniel Anderson, SSRL hosted an antenna building workshop at the annual UGA Hacks Makethon. Attendees were able to experiment with soldering to make a functional, directional antenna using tape measure, pvc pipes, cabling, among other materials."
+  },
+  {
+   "title": "Women In STEM Presentation",
+   "date": "October 26th, 2023",
+   "location": "Clarke Central High School",
+   "age": "9th-12th grade",
+   "students": "15",
+   "image": "/images/documents/thumbnails/WomenInStemPres.jpg",
+   "description": "SSRL team members:  Raksha Adama, Lainey Gammon, Emma Owens, Delaney Murray, Ellemieke Van Kints, and Jillian Russell, partnered with the Clarke Central High School Women in STEM club to host a presentation for high school students. The presentation was dedicated towards pursuing a career in STEM, with a focus on the aerospace industry."
+  },
+  {
+   "title": "Space Electronics",
+   "date": "May 6th 2018",
+   "location": "Cheatham Hill Elemetary school",
+   "age": "5th grade",
+   "students": "30",
+   "image": "/images/documents/thumbnails/Cheatham20181.JPG",
+   "description": "Caleb Adams and Nicholas Heavner designed and interactive lab to teach students how to make motors, electronics, and simple rockets. They built DIY hexbugs from cell phone motors and baic rockets using NASA.edu materials."
+  },
+  {
+   "title": "Experience UGA Science Learning Fair",
+   "date": "March 1st 2018",
+   "location": "UGA",
+   "age": "9th grade",
+   "students": "200",
+   "image": "/images/logos/ssrl_logo_short.png",
+   "description": "The SSRL participated in the \"Experience UGA Science Learning Fair \", which had attendees from Cedar Shoals High School. We setup a booth with a grade level appropriate booth about various space-related topics and developments in the lab."
+  },
+  {
+   "title": "CubeSats and Keplers Laws",
+   "date": "November 7th, 2017",
+   "location": "Cedar Shoals High School",
+   "age": "11th grade",
+   "students": "28",
+   "image": "/images/documents/thumbnails/CedarShoals-2017.JPG",
+   "description": "SSRL team members Paige Copenhaver, Godfrey Hendrix, and Byron Williams taught Kepler's Laws and Orbital Mechanics for the Advanced Physics Class at Cedar Shoals High School."
+  },
+  {
+   "title": "Women in Technology Workshop",
+   "date": "May 25th, 2017",
+   "location": "SSRL",
+   "age": "8th grade",
+   "students": "16",
+   "image": "/images/documents/thumbnails/Women-in-tech-20174.jpg",
+   "description": "The Small Satellite Research Laboratory hosted 16 eighth grade females from Madison County Middle School where they learned about CubeSats, soft circuits, 3D printing, and how to program micro controllers. Participants built their own 1U cardboard CubeSat’s using materials acquired from NASA and they learned about other small satellites, the two missions at UGA, and the capabilities of the lab. During their tour of the lab the students were able to see our 3D printers in action, learn how they work, and got to take home one of the 3D printed objects. Students also learned about basic circuits and the emerging world of soft circuits. They designed and created bracelets that illuminated when attached to their wrists, allowing them to create their own personal designs while having to correctly sew/connect the different components of the circuit. The other project utilized LilyPad Arduino development boards, where they learned how to write code for the Arduino microprocessor. They programed the boards to play music, vibrate, make different LEDs flash, and even detect temperature. The students learned how to alter the programming of the Arduino so they could create their own projects after the workshop was completed.."
+  },
+  {
+   "title": "Morgan County Tour",
+   "date": "Feburary 17th, 2017",
+   "location": "SSRL",
+   "age": "11th and 12th grade",
+   "students": "45",
+   "image": "/images/documents/thumbnails/Morgan-County-2017.jpg",
+   "description": "The UGA Small Sat Lab hosted 3 groups of 15 students in the lab showing them the satellte design and integration process. They were given brief overviews of 3d printing, satellite stack design, proper electrostatic dischage procedures, software designed radio, and vacuum chambers.The high schoolers interacted with the lab students by asking questions and looking at models.."
+  },
+  {
+   "title": "NSF LISELL-B Family Day",
+   "date": "October 8th 2016",
+   "location": "The Univeristy of Georgia",
+   "age": "Kids-Adults",
+   "students": "200",
+   "image": "/images/documents/thumbnails/NSF-Family.JPG",
+   "description": "The UGA Small Satellite Research Laboratory hosted 3, 50 mintute workshops for the NSF Lisell-B family science day reaching iver 100 students. Megan Le Corre, Graham Grable, Adam king, and Godfrey Hendricks discussed space based science with parents and kids of all ages. The discused electronics involved in building satellities, capabilities of science that can be done from space and had demos the familys could interact with: 3-D printer, Arduino, Kerbal Space Program, and a model 3U CubeSat. For the 3-D printing demonstration, the students were shown in the lab how our 3-D printer operates. The Arduino station showed them how to code a sensor to put out a pitch that varies with distance and vary and LED's output. The Kerbal Space Program station taught the students the basics of rocket design and orbital mechanics."
+  },
+  {
+   "title": "CubeSats and Keplers Laws",
+   "date": "September 23rd, 2016",
+   "location": "Cedar Shoals High School",
+   "age": "11th grade",
+   "students": "27",
+   "image": "/images/documents/thumbnails/CedarShoals-2016.jpeg",
+   "description": "SSRL team members Megan Le Corre, Paige Copenhaver, and Graham Grable taught Kepler's Laws and Orbital Mechanics for the Advanced Physics Class at Cedar Shoals High School. 'Thank you so much for doing a presentation in my class on Keplers Laws and Orbital Mechanics. I dont know if you will ever know the deep impact you had on my students. You dispelled a lot of false beliefs about becoming a physics major and increased the possiblities of entertaining a major or a minor in physics; and also, career opportunities in the field. All my kids loved the lab that you brought and I learned a lot as well. I hope we can keep doing this every year. This is the best thing I could have ever doing for my kids. I thank you very much!!!!' Jackie Elder, science, Cedar Shoals High School."
+  },
+  {
+   "title": "NSF LISELL-B Family Day",
+   "date": "June 26th - 29th, 2016",
+   "location": "SSRL",
+   "age": "5th to 12th grade",
+   "students": "90",
+   "image": "/images/documents/thumbnails/NSF-2016.JPG",
+   "description": "The UGA Small Satellite Research Laboratory hosted a total of 90 middle and high school age students in 3 one hour long sessions from June 26 through June 29. Four stations were present in which the students were able to interact with; 3-D printing, Arduino, Kerbal Space Program, and a drone demostration. For the 3-D printing demonstration, the students were shown in the lab how our 3-D printer operates. The Arduino station showed them how to code a sensor to put out a pitch that varies with distance. The Kerbal Space Program station taught the students the basics of rocket design and orbital mechanics. Finally the drone demonstation showed how an UAV worked without any operator input."
+  }
+ ],
+ "publicationsPage": {
+  "intro": "Theses, papers, conference proceedings, posters, and presentations from a decade of student and faculty research at SSRL."
+ },
+ "publications": [
+  {
+   "title": "Optimizing CubeSat Bus Design for Versatile Payload Integration: Standardization through Additive Manufacturing",
+   "authors": "A. Rajkumar, D. Mishra",
+   "year": 2025,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/2025-OptimizingCubeSatBusDesignAshwath.pdf",
+   "image": ""
+  },
+  {
+   "title": "Secure Cloud Architecture for Protecting the Software of Space Vehicles",
+   "authors": "K. Raviprakash, C. Bonesteel, S. Whilden, D. Mishra",
+   "year": 2023,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/SecureCloudArchitecture-SmallSat2023.pdf",
+   "image": "/images/documents/thumbnails/securecloud.png"
+  },
+  {
+   "title": "Optimization Of Command Execution Testing Procedures",
+   "authors": "A. Yellapragada, V. Ghildyal, S. Whilden, D. Mishra",
+   "year": 2023,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/Optimization%20Of%20Command%20Execution%20Testing%20Procedures-SmallSat2023.pdf",
+   "image": "/images/documents/thumbnails/commandExecution.png"
+  },
+  {
+   "title": "Development of a Low-Cost Energy Storage Solution for CubeSats",
+   "authors": "I. Garon, O. Fairlamb, D. Mishra",
+   "year": 2023,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/Low%20Cost%20Energy%20Storage%20Solution-SmallSat2023.pdf",
+   "image": "/images/documents/thumbnails/energyStorage.png"
+  },
+  {
+   "title": "Development of MEMESat-1 Passive Magnetic Attitude Control ADCS Simulations",
+   "authors": "J. Russell, S. Whilden, D. Mishra",
+   "year": 2023,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/MEMESat-1%20Passive%20Magnetic%20Attitude%20Control-SmallSat2023.pdf",
+   "image": "/images/documents/thumbnails/magneticAttitudeControl.png"
+  },
+  {
+   "title": "Error-Resilient Compression: Using Deep Learning and Polar Coding to Improve Satellite Communication",
+   "authors": "A. Hammond, J. Brisby, D. Mishra",
+   "year": 2023,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/Error%20Resillient%20Compression-SmallSat2023.pdf",
+   "image": "/images/documents/thumbnails/errorResilientCompression.png"
+  },
+  {
+   "title": "Developing a Comprehensive Power Simulation Model for the MEMESat-1 CubeSat using Orbital Dynamics",
+   "authors": "M. Knauss, A.B. Ozdener, V. Ghildyal, D. Mishra",
+   "year": 2023,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/Comprehensive%20Power%20Simulation%20Model%20MEMESat-SmallSat2023.pdf",
+   "image": "/images/documents/thumbnails/powerSimulationMemesat.png"
+  },
+  {
+   "title": "Optical Alignment and Tuning of Multiview Onboard Computational Imager (MOCI) 6U CubeSat Optical Payload",
+   "authors": "C. Bradford, D. Mishra",
+   "year": 2023,
+   "types": [
+    "poster"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/posters/OpticalAlignmentMOCI.pdf",
+   "image": "/images/documents/thumbnails/OpticalAlignment.png"
+  },
+  {
+   "title": "Development and Implementation of Automated Planning in CubeSats",
+   "authors": "L. Riley, V. Ghildyal, C. Bonesteel, D. Mishra",
+   "year": 2023,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/papers/AutomatedCubeSats.pdf",
+   "image": "/images/documents/thumbnails/AutomatedCubeSats.png"
+  },
+  {
+   "title": "The Mission for Education and Multimedia Engagement: Breaking the Barriers to Satellite Education",
+   "authors": "C. Lassiter, M. Starks, C. Versteeg, S. Whilden, D. Mishra",
+   "year": 2023,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/papers/Breaking_the_Barriers_to_Satellite_Education.pdf",
+   "image": "/images/documents/thumbnails/satellite_education.png"
+  },
+  {
+   "title": "Space-operating Linux: An Operating System for High Performance AI Computation on Commercial-Grade Equipment in Low Earth Orbit",
+   "authors": "E. Miller",
+   "year": 2022,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/papers/Space-operating%20Linux.pdf",
+   "image": "/images/documents/thumbnails/spaceOperatingLinux.png"
+  },
+  {
+   "title": "Utilizing Additive Manufacturing of Semi-Crystalline Thermoplastics and Topology Optimized Generative Designs for Complex Small Satellite Bus Geometries",
+   "authors": "W. Bradford, A. Delliponti, R. Formel",
+   "year": 2022,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/papers/smallsat-bus.pdf",
+   "image": ""
+  },
+  {
+   "title": "Co-Operating Systems: A Technical Overview of Multiple Onboard Operating Systems",
+   "authors": "C. Bonesteel, E. Tichenor, E. Miller, A. Rodriguez",
+   "year": 2022,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/papers/Co-Operating-Systems.pdf",
+   "image": ""
+  },
+  {
+   "title": "Spectral Ocean Color (SPOC): Lessons Learned from the University of Georgia Small Satellite Research Laboratory's First Satellite",
+   "authors": "S. Whilden, D. Mishra, D. Cotten, N. Neel",
+   "year": 2022,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/papers/SPOC_LessonsLearned_2022.pdf",
+   "image": ""
+  },
+  {
+   "title": "A Hardware Accelerated Computer Vision Library for 3D Reconstruction Onboard Small Satellites",
+   "authors": "C. Adams, J. Parker, D. Cotten",
+   "year": 2021,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "",
+   "document": "/images/documents/papers/adams2021-accelerated-cv.pdf",
+   "image": ""
+  },
+  {
+   "title": "Design Simulation and Testing of a Custom Co-Processor for Cubesatellites in LEO",
+   "authors": "J. Heimerl, A. Spain, A. Lin, D. Cotten",
+   "year": 2021,
+   "types": [
+    "paper"
+   ],
+   "venue": "35th annual AIAA/USU Conference on Small Satellites",
+   "date": "August 7, 2021",
+   "document": "/images/documents/papers/CORGI_SmallSat2021.pdf",
+   "image": "/images/documents/thumbnails/CORGI_SmallSat2021.png"
+  },
+  {
+   "title": "Design and Test of Novel Computing System for Low Earth Orbit",
+   "authors": "J. Heimerl, D. Cotten, D. Mishra",
+   "year": 2021,
+   "types": [
+    "paper"
+   ],
+   "venue": "",
+   "date": "April 12, 2021",
+   "document": "/images/documents/posters/Heimerl_Symposium_2021.pdf",
+   "image": "/images/documents/thumbnails/Heimerl_Symposium_2021.png"
+  },
+  {
+   "title": "Basics of Passive PMOS Radiation Sensing for Low Earth Orbit",
+   "authors": "Justin Heimerl",
+   "year": 2020,
+   "types": [
+    "paper",
+    "conference"
+   ],
+   "venue": "",
+   "date": "December 9, 2020",
+   "document": "/images/documents/papers/Basics_of_Passive_PMOS_RadiationSensing_for_Low_Earth_Orbit.pdf",
+   "image": "/images/documents/thumbnails/papers/Passive_PMOS_RadiationSensing_for_LEO.png"
+  },
+  {
+   "title": "SmallSat Conference Poster",
+   "authors": "UGA SSRL",
+   "year": 2020,
+   "types": [
+    "conference",
+    "poster"
+   ],
+   "venue": "",
+   "date": "August 2, 2020",
+   "document": "/images/documents/posters/LAB_FULL-2.pdf",
+   "image": "/images/documents/thumbnails/MOCI_patch.png"
+  },
+  {
+   "title": "High Performance Computation with Small Satellites and Small Satellite Swarms for 3D Reconstruction",
+   "authors": "C. Adams",
+   "year": 2020,
+   "types": [
+    "theses",
+    "paper"
+   ],
+   "venue": "Master's of Science in Computer Science, The University of Georgia",
+   "date": "May 8, 2020",
+   "document": "/images/documents/papers/CalebAdamsMSThesis.pdf",
+   "image": "/images/documents/thumbnails/adamsThesis.png"
+  },
+  {
+   "title": "An Exploration of the Art Gallery Problem with Small Satellites",
+   "authors": "C. Adams, D. Cotten, D. Mishra, R. Parasuraman",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Adams-etal-Art_Gallery_w_Small_Sats.pdf",
+   "image": "/images/documents/thumbnails/Adams-etal-Art_Gallery_w_Small_Sats-1.png"
+  },
+  {
+   "title": "Feasibility of CubeSat Frames for Heat Dissipation",
+   "authors": "M. Ely, D. Cotten, D. Mishra",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Ely-cotten-mishra-Symposium_2019.pdf",
+   "image": "/images/documents/thumbnails/Ely-cotten-mishra-Symposium_2019-1.png"
+  },
+  {
+   "title": "Radiation Sensing and Interface Circuity in Support of High-Performance Computation in a Small Satellite Payload",
+   "authors": "J. Heimerl, D. Cotten, D. Mishra",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Heimerl-Cotten-Mishra.pdf",
+   "image": "/images/documents/thumbnails/Heimerl-Cotten-Mishra-1.png"
+  },
+  {
+   "title": "A Method for Using a TX2i for Onboard Computer via Serial Connection",
+   "authors": "S.G. Hendrix, E. Miller, D. Cotten, D. Mishra",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Hendrix-Miller-Cotten-Mishra-TX2i_Control_Program_Poster.pdf",
+   "image": "/images/documents/thumbnails/Hendrix-Miller-Cotten-Mishra-TX2i_Control_Program_Poster-1.png"
+  },
+  {
+   "title": "Space Environment Research and Validation of Accelerate LAN processing",
+   "authors": "A. Kinkade, A. Spain, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Kinkade-Spain-Cotten-SERVAL_Space_Syposium_2019_Vertical.pdf",
+   "image": "/images/documents/thumbnails/Kinkade-Spain-Cotten-SERVAL_Space_Syposium_2019_Vertical-1.png"
+  },
+  {
+   "title": "Proposal for an Ultra-Cheap, Fault-Tolerant Comman & data Handling System",
+   "authors": "A. Lin, J. Roach, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Lin-Roach-Cotten-Ultra-Cheap__Fault-Tolerant_CDH.pdf",
+   "image": "/images/documents/thumbnails/Lin-Roach-Cotten-Ultra-Cheap__Fault-Tolerant_CDH-1.png"
+  },
+  {
+   "title": "Corruption Tolerant Operation System for GPU in Low Earth Orbit",
+   "authors": "E. Miller, D. Cotten, D. Mishra",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Miller-Cotten-Mishra-TMR_Poster.pdf",
+   "image": "/images/documents/thumbnails/Miller-Cotten-Mishra-TMR_Poster-1.png"
+  },
+  {
+   "title": "Agile, Elastic and Flexible: Incorporating AWS's Cloud-Based Technologies with Ground Systems",
+   "authors": "C. Venenga, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Venenga-Cotten-Symposium_Poster.pdf",
+   "image": "/images/documents/thumbnails/Venenga-Cotten-Symposium_Poster-1.png"
+  },
+  {
+   "title": "Orbital Simulation Tools for CubeSat Missions",
+   "authors": "S. Whilden, C. McFarren, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta,GA",
+   "date": "November 18, 2019",
+   "document": "/images/documents/posters/Whilden_McFerren_Cotten.pdf",
+   "image": "/images/documents/thumbnails/Whilden_McFerren_Cotten-1.png"
+  },
+  {
+   "title": "Validation of Structure from Motion Algorithms Through Testing Apparatuses",
+   "authors": "C. Busbey, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "Spring 2019",
+   "document": "/images/documents/posters/SFM%20Poster_fixed.pdf",
+   "image": ""
+  },
+  {
+   "title": "Analysis and Design of Aluminium-6061 Structures for use in Satellites",
+   "authors": "N. Heavner, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Heavner-CURO_Poster.pdf",
+   "image": "/images/documents/thumbnails/Heavner-CURO_Poster-1.png"
+  },
+  {
+   "title": "A Study into the Structural and Thermal Integrity of 6U Cube Satellite Subsystems and Components",
+   "authors": "M. Ely, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Ely_CURO_Poster_Ely.pdf",
+   "image": "/images/documents/thumbnails/Ely_CURO_Poster_Ely-1.png"
+  },
+  {
+   "title": "Implementing Fault Tolerance and Radiation Hardening for an Accelerated Computing Platform in Low Earth Orbit",
+   "authors": "J. Roach, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/presentations/Roach-_CURO_Oral.pptx",
+   "image": "/images/documents/thumbnails/Roach-_CURO_Oral-01.png"
+  },
+  {
+   "title": "Modeling the Attitude Determination and Control Subsystems(ADCS) for Pointing",
+   "authors": "A. Lin, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Lin_CURO_2019.pdf",
+   "image": "/images/documents/thumbnails/Lin_CURO_2019-1.png"
+  },
+  {
+   "title": "UHF Half-Duplex Telecommand and Telemetry for Successful and Accurate Satellite Communication",
+   "authors": "M. Saki, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Saki-CURO_Poster_Saki.pdf",
+   "image": "/images/documents/thumbnails/Saki-CURO_Poster_Saki-1.png"
+  },
+  {
+   "title": "Small Satellite Communications: Functionality and Testing",
+   "authors": "C. Venenga, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Venenga-2019_CURO_Poster.pptx",
+   "image": "/images/documents/thumbnails/Venenga-2019_CURO_Poster-1.png"
+  },
+  {
+   "title": "Undegraduates Modeling Small Satellites with Thermal Desktop",
+   "authors": "K. Deal, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Deal_-_CURO_2019_-_Poster.pdf",
+   "image": "/images/documents/thumbnails/Deal_-_CURO_2019_-_Poster-1.png"
+  },
+  {
+   "title": "Design and Implementation for Power Verification Engine for Small Satellite",
+   "authors": "S. Whitcomb, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "",
+   "image": ""
+  },
+  {
+   "title": "Steady State Thermal Analysis of the 3U SPOC Satellite in ANSYS Workbench",
+   "authors": "N. Patel, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA CURO Symposium",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Patel-Curo.pdf",
+   "image": "/images/documents/thumbnails/Patel-Curo-1.png"
+  },
+  {
+   "title": "Front End Design/Development for Lab Systems",
+   "authors": "D. Huynh, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Website Design and Development for LabOps",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Huynh-2019CURO.png",
+   "image": "/images/documents/thumbnails/Huynh-2019CURO.png"
+  },
+  {
+   "title": "Structural-thermal Optical Performance Analysis of Small Satellite Payloads",
+   "authors": "A. Watson-Jones, D. Cotten",
+   "year": 2019,
+   "types": [
+    "poster"
+   ],
+   "venue": "Building a Better Box: Design and Analysis of 3U and 6U Cubesat Frames",
+   "date": "April 8, 2019",
+   "document": "/images/documents/posters/Watson-Jones_CURO.pdf",
+   "image": "/images/documents/thumbnails/Watson-Jones_CURO-1.png"
+  },
+  {
+   "title": "SPOC: The Spectral Ocean Color Mission",
+   "authors": "David L. Cotten, Nicholas Neel, Deepak Mishra, Marguerite Madden, Caleb Adams, Susanne Ullrich, Adrian Burd, Malcolm Adams, Kaitlyn Summey, Casper Versteeg, Jackson Parker, Fred Beyette",
+   "year": 2019,
+   "types": [
+    "paper",
+    "conference"
+   ],
+   "venue": "33nd Annual AIAA/USU Conference on Small Satellites",
+   "date": "August 2 - Agust 8, 2019",
+   "document": "/images/documents/papers/david_smallsat_2019_paper.pdf",
+   "image": "/images/documents/thumbnails/spocsmallsat2019paper.png"
+  },
+  {
+   "title": "Towards an Integrated GPU Accelerated SoC as a Flight Computer for Small Satellites",
+   "authors": "C. Adams, A. Spain, J. Parker, M. Hevert, D. Cotten, and J. Roach",
+   "year": 2019,
+   "types": [
+    "paper",
+    "conference"
+   ],
+   "venue": "IEEE Aerospace, Big Sky, MT",
+   "date": "Mar 2 - Mar 9, 2019",
+   "document": "/images/documents/papers/Adams_GPU_Paper.pdf",
+   "image": "/images/documents/thumbnails/afc_block.png"
+  },
+  {
+   "title": "Towards an Integrated GPU Accelerated SoC as a Flight Computer for Small Satellites",
+   "authors": "C. Adams, A. Spain, J. Parker, M. Hevert, D. Cotten, and J. Roach",
+   "year": 2019,
+   "types": [
+    "presentation"
+   ],
+   "venue": "IEEE Aerospace, Big Sky, MT",
+   "date": "Mar 2 - Mar 9, 2019",
+   "document": "/images/documents/presentations/IEEE_Aerospace_GPU_Presentation.pdf",
+   "image": "/images/documents/thumbnails/afc_shot.png"
+  },
+  {
+   "title": "Understanding the Kalman Filter (initial version)",
+   "authors": "C. Adams",
+   "year": 2019,
+   "types": [
+    "paper"
+   ],
+   "venue": "Internal Training",
+   "date": "Feb 28, 2019",
+   "document": "/images/documents/papers/adams_understanding_kalman.pdf",
+   "image": "/images/documents/thumbnails/simple_kalman.png"
+  },
+  {
+   "title": "The Spectral Ocean Color (SPOC) Small Satellite Mission: Developing an Adjustable Multispectral Imager",
+   "authors": "N. Neel, D.L. Cotten, D. Mishra, S. Ullrich, M. Adams, A. Burd, M. Madden, and T. Mote",
+   "year": 2018,
+   "types": [
+    "conference"
+   ],
+   "venue": "Poster Presentation at American Geophysical Union (AGU) Meeting, Washington, D.C.",
+   "date": "December 2018",
+   "document": "/images/documents/posters/hollis_boi.pdf",
+   "image": "/images/documents/thumbnails/hollisboi.png"
+  },
+  {
+   "title": "Multi View Tech Demonstration",
+   "authors": "C. Adams, J. Parker, D.L. Cotten",
+   "year": 2018,
+   "types": [],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 14th, 2018",
+   "document": "/images/documents/presentations/MOCI_Software_Demo2018.pdf",
+   "image": "/images/documents/thumbnails/normals.png"
+  },
+  {
+   "title": "How UGA is Helping Develop the Next Generation of Systems Engineers for the State of Georgia",
+   "authors": "D.L. Cotten",
+   "year": 2018,
+   "types": [
+    "presentation"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 14th, 2018",
+   "document": "/images/documents/presentations/Cotten-SSI.pdf",
+   "image": ""
+  },
+  {
+   "title": "GPU Accelerated SoCs as Flight Computers for Small Satellites",
+   "authors": "C. Adams, D.L. Cotten, J. Parker, A. Spain",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "/images/documents/posters/GPU_SmallSatposter.pdf",
+   "image": ""
+  },
+  {
+   "title": "Steady State Thermal Analysis of the Avionics Stack for the 3U Cube Satellite SPOC",
+   "authors": "K. Deal, N. Patel, and D.L. Cotten",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "",
+   "image": ""
+  },
+  {
+   "title": "Feasibility of CubeSat Frames for Heat Dissipation Multi-view Onboard Computational Imager (MOCI)",
+   "authors": "N. Heavner, M. Ely, D. Mishra and D.L. Cotten",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "/images/documents/posters/Heavner-Ely-cotten-mishra-SSI.pdf",
+   "image": ""
+  },
+  {
+   "title": "Design and Implementation of a Novel Software Interface for an Adjustable Multispectral Payload",
+   "authors": "A. King and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "/images/documents/posters/King-cotten,mishra-SSI-SPOC.pdf",
+   "image": ""
+  },
+  {
+   "title": "Implementing Fault Tolerance and Radiation Hardening on a Commercial Off the Shelf Accelerated Computing Processor in Space",
+   "authors": "A. Lin, J. Roach, and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "",
+   "image": "/images/documents/thumbnails/fault_tolerance_poster.png"
+  },
+  {
+   "title": "Software Architecture of the UGA COSMO Ground Station",
+   "authors": "R. Red, M. Saki, D. Mishra, and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "/images/documents/posters/Red-Saki-cotten-mishra-SSI%20Poster.pdf",
+   "image": "/images/documents/thumbnails/software_architecure.png"
+  },
+  {
+   "title": "Post-Launch Optical Aberration Detection for Small Satellites",
+   "authors": "K. Summey, D. Mishra, and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "/images/documents/posters/Summey-Cotten-Mishra-wavefront%20analysis.pdf",
+   "image": "/images/documents/thumbnails/post_launch.png"
+  },
+  {
+   "title": "Implementing a Software-Defined Radio Scheme for a CubeSat Ground Station",
+   "authors": "S. Whilden, N. Neel, D. Mishra, and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "/images/documents/posters/Whilden-neel-cotten-mishra-Software-Defined%20Radio%20Scheme%20for%20a%20CubeSat%20Ground%20Station%20%281%29.pdf",
+   "image": "/images/documents/thumbnails/implementing_software.png"
+  },
+  {
+   "title": "The Spectral Ocean Color Satellite: A Pre-Integration, Post Critical Design Review Overview",
+   "authors": "Hollis Neel, David L. Cotten Phd",
+   "year": 2018,
+   "types": [
+    "presentation"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "November 13th, 2018",
+   "document": "/images/documents/presentations/SPOC_Design_Review.pdf",
+   "image": ""
+  },
+  {
+   "title": "A Near Real Time Space Based Computer Vision System for Accurate Terrain Mapping",
+   "authors": "Caleb Adams and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "paper",
+    "conference"
+   ],
+   "venue": "32nd Annual AIAA/USU Conference on Small Satellites",
+   "date": "August 2018",
+   "document": "/images/documents/papers/Adams_32nd_SmallSatConference.pdf",
+   "image": ""
+  },
+  {
+   "title": "Thermal Management and Design of High Heat Small Satellite Payloads",
+   "authors": "Casper Versteeg and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "paper",
+    "conference"
+   ],
+   "venue": "32nd Annual AIAA/USU Conference on Small Satellites",
+   "date": "August 2018",
+   "document": "/images/documents/papers/Thermal_Management_of_High_Heat_Small_Satellite_Payloads.pdf",
+   "image": ""
+  },
+  {
+   "title": "Preliminary Thermal Analysis of Small Satellites",
+   "authors": "Casper Versteeg and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "paper",
+    "conference"
+   ],
+   "venue": "AIAA Region II Student Conference",
+   "date": "April 5th 2018",
+   "document": "/images/documents/papers/Preliminary_Thermal_Analysis_of_Small_Satellites.pdf",
+   "image": ""
+  },
+  {
+   "title": "The Multi-view Onboard Computational Imager (MOCI) Mission: A 3U Sized Supercomputer Floating in Space",
+   "authors": "Nicholas Heavner and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "2018 NASA Laboratory for Astrophysics Workshop",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/NASALAW_Poster_Heavner.pdf",
+   "image": "/images/documents/thumbnails/Heavner-2018NASALAW-MOCI.png"
+  },
+  {
+   "title": "Pseudo Invariant and Coastal Target Feasibility",
+   "authors": "Megan Arogeti and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Arogeti%20-%202018%20CURO%20Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Compression and Encryption Methods for Small Satellite Communications",
+   "authors": "Ethan Barnes and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Barnes%20-%202018%20CURO_Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Joule Heating Analysis of Spacecraft PCB's",
+   "authors": "Michael Buzzy and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "presentation"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "",
+   "image": ""
+  },
+  {
+   "title": "Antenna Theory and the University of Georgia's First Ground Station",
+   "authors": "Paige Copenhaver and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "",
+   "image": ""
+  },
+  {
+   "title": "UGA’s Leap to Space: Small Satellite Research Lab Testing",
+   "authors": "Nichlas Endler and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "presentation"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/presentations/Endler%20-%202018%20CURO%20Presentation.pdf",
+   "image": ""
+  },
+  {
+   "title": "Structural Analysis of Small Satellites SPectral Ocean Color (SPOC)",
+   "authors": "Parker Ensing and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Ensing-%202018%20CURO%20Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Enhancement of Space-Borne Sensors through Adaptive Temperature Control and Thermoelectric Modules",
+   "authors": "Graham Grable and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Grable-2018%20CURO%20Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Cost Effective Thermal Vacuum Testing System",
+   "authors": "Samuel Hendrix and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Hendrix%20-%202018%20CURO%20Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Concept of Operations in Small Satellite Functionality",
+   "authors": "Bjorn Leicher and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Leicher-2018_CURO_Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Structural-Thermal Optical Performance Analysis of Small Satellite Payloads",
+   "authors": "Casper Versteeg and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Versteeg-2018_CURO_Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Modeling the Attitude Determination and Control Subsystem (ADCS) on 3U CubeSat",
+   "authors": "Casper Versteeg, Alexandria Lin, and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Lin-2018CURO.pdf",
+   "image": ""
+  },
+  {
+   "title": "How Beta Angle Determines CubeSat Mission Development",
+   "authors": "Sydeny Whilden and David L. Cotten PhD",
+   "year": 2018,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 9th, 2018",
+   "document": "/images/documents/posters/Whilden-2018_CURO_Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Batch Analytical Comparisons",
+   "authors": "Caleb Adams, Nicholas (Hollis) Neel, and David L. Cotten PhD",
+   "year": 2017,
+   "types": [
+    "presentation"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "19 October 2017",
+   "document": "/images/documents/presentations/Adams,Caleb_Presentation.pdf",
+   "image": ""
+  },
+  {
+   "title": "Self-Improving Structure-from-Motion in Orbit",
+   "authors": "Jacob Conley and David L. Cotten PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "18 October 2017",
+   "document": "/images/documents/posters/Self-Improving_Structure-from-Motion.pdf",
+   "image": ""
+  },
+  {
+   "title": "System to Cool Satellite Sensors",
+   "authors": "Graham Grable and David L. Cotten PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "18 October 2017",
+   "document": "/images/documents/posters/Graham_Symposium_on_Space_Innovations.pdf",
+   "image": ""
+  },
+  {
+   "title": "Design of a CubeSat Ready Hyperspectral Camera",
+   "authors": "Matthew Hevert",
+   "year": 2017,
+   "types": [
+    "presentation"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "19 October 2017",
+   "document": "/images/documents/presentations/ATL_Symposium_Presentation.pdf",
+   "image": ""
+  },
+  {
+   "title": "Concept of Operations in Small Satellite Functionality",
+   "authors": "Bjorn Leicher, Paige Copenhaver, Caleb Adams, David L. Cotten PhD., and Deepak Mishra PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "18 October 2017",
+   "document": "/images/documents/posters/Symposium_for_Space_Innovations_Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Feature Matching from Orbiting Vehicles",
+   "authors": "Nicholas (Hollis) Neel, Caleb Adams, and David L. Cotten PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "18 October 2017",
+   "document": "/images/documents/posters/Feature_Matching_from_Orbiting_Vehicles.pdf",
+   "image": ""
+  },
+  {
+   "title": "Thermal and Structural Simulations of Small Satellite Systems",
+   "authors": "Casper Versteeg, David L. Cotten PdD., and Deepak Mishra PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "18 October 2017",
+   "document": "/images/documents/posters/Casper_Versteeg_Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "CubeSats and Radiation Damage",
+   "authors": "Sydney Whilden, David L. Cotten PhD., and Deepak Mishra PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "Symposium on Space Innovation, Atlanta, GA",
+   "date": "18 October 2017",
+   "document": "/images/documents/posters/Sydney_Whilden_Cubesats_and_radiation_damage.pdf",
+   "image": ""
+  },
+  {
+   "title": "Final Results of a Solid-State Cooling Mechanism",
+   "authors": "Graham Grable and David L. Cotten PhD",
+   "year": 2017,
+   "types": [
+    "conference",
+    "poster"
+   ],
+   "venue": "31st Annual AIAA/USU Conference on Small Satellites",
+   "date": "August 2017",
+   "document": "/images/documents/posters/Graham-Poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Feasability of Structure from motion over planetary bodies",
+   "authors": "Caleb Adams, David L. Cotten PhD, Deepak Mishra PhD, and Nicholas (Hollis) Neel",
+   "year": 2017,
+   "types": [
+    "conference",
+    "presentation"
+   ],
+   "venue": "31st Annual AIAA/USU Conference on Small Satellites",
+   "date": "August 2017",
+   "document": "/images/documents/presentations/Feasability_of_Structure_from_motion_over_planetary_bodies_using_small_satellites.pdf",
+   "image": ""
+  },
+  {
+   "title": "Structure from Motion from a Constrained Orbiting Platform",
+   "authors": "Caleb Adams, David L. Cotten PhD, Deepak Mishra PhD, and Nicholas (Hollis) Neel",
+   "year": 2017,
+   "types": [
+    "presentation"
+   ],
+   "venue": "International Space Station R&D Conference, Washington D.C.",
+   "date": "July 2017",
+   "document": "/images/documents/posters/Structure_from_Motion_from_a_Constrained_Orbit.pdf",
+   "image": ""
+  },
+  {
+   "title": "Spectral Ocean Color Satellite",
+   "authors": "David L. Cotten PhD, Caleb Adams, Deepak Mishra PhD, Nicholas (Hollis) Neel, Graham Grable, and Khoa Ngo",
+   "year": 2017,
+   "types": [
+    "presentation"
+   ],
+   "venue": "CubeSat Developers Workshop, San Luis Obispo, CA",
+   "date": "April 26, 2017",
+   "document": "/images/documents/presentations/UGAWorkshop2017CubeSatDeveloper.pdf",
+   "image": ""
+  },
+  {
+   "title": "Preliminary Design of a Solid-State Thermoelectric Cooling System for Small Satellite Sensors",
+   "authors": "Graham Grable, Khoa Ngo, Megan LeCorre, Paul Keith, Ramana Pidaparti",
+   "year": 2017,
+   "types": [
+    "paper",
+    "conference"
+   ],
+   "venue": "AIAA Region II Student Conference",
+   "date": "April 2017",
+   "document": "",
+   "image": ""
+  },
+  {
+   "title": "The Feasibility of Structure from Motion over Planetary Bodies with Small Satellite Systems",
+   "authors": "Caleb Adams, David L. Cotten PhD",
+   "year": 2017,
+   "types": [
+    "presentation"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 3, 2017",
+   "document": "/images/documents/presentations/Space_SFM-2017_CURO_Syposium.pdf",
+   "image": ""
+  },
+  {
+   "title": "Structural Design and Optimization of SPOC Satellite",
+   "authors": "Graham Grable, Megan LeCorre, and David L Cotten PhD",
+   "year": 2017,
+   "types": [
+    "presentation"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 3, 2017",
+   "document": "/images/documents/presentations/StructuralAnalysisSPOC_r2.pdf",
+   "image": ""
+  },
+  {
+   "title": "Laboratory Operations Support for Small Satellite Research Laboratory",
+   "authors": "Paul Hwang, James Roachand Marguerite Madden PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 3, 2017",
+   "document": "/images/documents/posters/lab_ops_curo_poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Accuracy of Dense Point Clouds Given Varying Image Quality",
+   "authors": "Nirav Ilango, David L. Cotten PhD, Caleb Adams, Nicholas (Hollis) Neel, Marguerite Madden PhD, Deepak Mishra PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 3, 2017",
+   "document": "/images/documents/posters/nirav_curo_poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Implementation of Structure from Motion from a Cube Satellite in Low Earth Orbit",
+   "authors": "Nicholas (Hollis) Neel and Marguerite Madden PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 3, 2017",
+   "document": "/images/documents/posters/hollis_curo_poster.pdf",
+   "image": ""
+  },
+  {
+   "title": "Simulation of Small Satellite Photovoltaic Power Generation Systems",
+   "authors": "Khoa Ngo and David L Cotten PhD",
+   "year": 2017,
+   "types": [
+    "presentation"
+   ],
+   "venue": "UGA Center for Undergraduate Research Symposium",
+   "date": "April 3, 2017",
+   "document": "/images/documents/presentations/KhoaNgoCURO2017-2.pdf",
+   "image": ""
+  },
+  {
+   "title": "STEM Opportunities for Undergraduates Building Nanosatellites: the NASA CubeSat Program Georgia",
+   "authors": "David L. Cotten PhD, Caleb Adams, Deepak Mishra PhD, Marguerite Madden, and Sergio Bernardes",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "IGTF/ASPRS Baltimore, MD",
+   "date": "14 March 2017",
+   "document": "/images/documents/posters/2017-ASPRS-IGTF-1-STEMopprotunities.pdf",
+   "image": ""
+  },
+  {
+   "title": "Building a Small Satellite Research Program at the University of Georgia: UGA Payload Development for CubeSats",
+   "authors": "David L. Cotten PhD., Caleb Adams, Deepak Mishra PhD, Marguerite Madden, Sergio Bernardes, Khoa Ngo, Nicholas (Hollis) Neel, Nirav Illango, Megan Le Corre, Graham Grable, and Adam King",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "IGTF/ASPRS Baltimore, MD",
+   "date": "14 March 2017",
+   "document": "/images/documents/posters/2017-ASPRS-IGTF-2-PayloadDevelopment.pdf",
+   "image": ""
+  },
+  {
+   "title": "Feasibility of Structure from Motion over Planetary Bodies using Small Satellites",
+   "authors": "Caleb Adams, David L. Cotten PhD., Nicholas (Hollis) Neel, Nirav Illango, Graham Grable, and Deepak Mishra PhD",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "Georgia Scientific Computing Symposium, Athens, GA",
+   "date": "February 25, 2017",
+   "document": "/images/documents/posters/2017-GeorgiaScientificComputingSymposium%20final.pdf",
+   "image": ""
+  },
+  {
+   "title": "The SPectral Ocean Color (SPOC) Small Satellite Mission: From Payload to Ground Station Development and Everything in Between",
+   "authors": "David L. Cotten, Sergio Bernardes, Deepak Mishra, Caleb Adams, Hollis Neel, Khoa Ngo, Megan LeCorre, Paige Copenhaver, Nirav Ilango, Adam King, Graham Grable, Paul Hwang",
+   "year": 2017,
+   "types": [
+    "poster"
+   ],
+   "venue": "AGU Meeting Fall Meeting, San Francisco, CA",
+   "date": "December 12-16, 2016",
+   "document": "/images/documents/posters/AGU2016-SPOC-final2.pdf",
+   "image": ""
+  },
+  {
+   "title": "Enhancing STEM Education through CubeSats:Using Satellite Integration as a Teaching Tool at a Non-Tech School",
+   "authors": "David L. Cotten, Sergio Bernardes, Deepak Mishra, Caleb Adams, Hollis Neel, Khoa Ngo, Megan LeCorre, Paige Copenhaver, Nirav Ilango, Adam King, Graham Grable, Paul Hwang",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "AGU Meeting Fall Meeting, San Francisco, CA",
+   "date": "December 12-16, 2016",
+   "document": "/images/documents/posters/AGU2016-SSRL-final3.pdf",
+   "image": ""
+  },
+  {
+   "title": "SPOC Payload",
+   "authors": "Authors",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "location-date",
+   "date": "",
+   "document": "/images/documents/posters/SPOC_RIGHT.pdf",
+   "image": ""
+  },
+  {
+   "title": "SPOC Mission Overview",
+   "authors": "Authors",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "location-date",
+   "date": "",
+   "document": "/images/documents/posters/SPOC_MIDDLE.pdf",
+   "image": ""
+  },
+  {
+   "title": "SPOC Science",
+   "authors": "Authors",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "location-date",
+   "date": "",
+   "document": "/images/documents/posters/SPOC_LEFT.pdf",
+   "image": ""
+  },
+  {
+   "title": "MOCI Payload",
+   "authors": "Authors",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "location-date",
+   "date": "",
+   "document": "/images/documents/posters/MOCI_RIGHT.pdf",
+   "image": ""
+  },
+  {
+   "title": "MOCI Mission Overview",
+   "authors": "Authors",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "location-date",
+   "date": "",
+   "document": "/images/documents/posters/MOCI_MIDDLE.pdf",
+   "image": ""
+  },
+  {
+   "title": "MOCI Science",
+   "authors": "Authors",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "location-date",
+   "date": "",
+   "document": "/images/documents/posters/MOCI_LEFT.pdf",
+   "image": ""
+  },
+  {
+   "title": "Lab Story",
+   "authors": "Authors",
+   "year": 2016,
+   "types": [
+    "poster"
+   ],
+   "venue": "location-date",
+   "date": "",
+   "document": "/images/documents/posters/LAB_STORY.pdf",
+   "image": ""
+  }
+ ],
+ "softwarePage": {
+  "intro": "Code, libraries, and tools developed by SSRL students for use on CubeSat flight computers and the ground."
+ },
+ "software": [
+  {
+   "title": "SSRLCV",
+   "subtitle": "Small Satellite Research Laboratory Computer Vision",
+   "image": "/images/documents/thumbnails/adamsThesis.png",
+   "version": "0.1",
+   "license": "LGPLv3",
+   "licenseLink": "https://www.gnu.org/licenses/lgpl-3.0.en.html",
+   "description": "Computer vision software library written in C++ and the Nvidia CUDA programming language for Nvidia GPU SoCs in space environments.\nWill be used onboard the MOCI satellite with our modified TX2i.\nCompatible with Ubuntu 16.04, Ubuntu 18.04, and Linux for Tegra.\nAlso runs on the TX2 and the Jetson Nano.\nIncludes SIFT feature detection, generation, and matching.\nIncludes point cloud filtering, 2-view and N-view triangulation, and 2-view bundle adjustment.",
+   "binaries": [
+    {
+     "label": "in progress",
+     "link": "",
+     "icon": []
+    }
+   ],
+   "source": [
+    {
+     "label": "(internal) gitlab source",
+     "link": "https://gitlab.smallsat.uga.edu/payload_software/SSRLCV",
+     "icon": [
+      "gitlab"
+     ]
+    },
+    {
+     "label": "(external) github mirror",
+     "link": "https://github.com/uga-ssrl/SSRLCV",
+     "icon": [
+      "github"
+     ]
+    }
+   ],
+   "documentation": [
+    {
+     "label": "SSRLCV Wiki",
+     "link": "https://github.com/uga-ssrl/SSRLCV/wiki",
+     "icon": []
+    },
+    {
+     "label": "Doxygen / Code Documentation",
+     "link": "http://104.236.14.11/doxygen/documentation/html/files.html",
+     "icon": []
+    },
+    {
+     "label": "(internal) SSRLCV Utilities",
+     "link": "https://gitlab.smallsat.uga.edu/payload_software/ssrlcv-utilities",
+     "icon": [
+      "gitlab"
+     ]
+    },
+    {
+     "label": "(external) SSRLCV Utilities mirror",
+     "link": "https://github.com/uga-ssrl/SSRLCV-Util",
+     "icon": [
+      "github"
+     ]
+    },
+    {
+     "label": "(internal) SSRLCV Sample Data",
+     "link": "https://gitlab.smallsat.uga.edu/payload_software/ssrlcv-sample-data",
+     "icon": [
+      "gitlab"
+     ]
+    },
+    {
+     "label": "(external) SSRLCV Sample Data mirror",
+     "link": "https://github.com/uga-ssrl/SSRLCV-Sample-Data",
+     "icon": [
+      "github"
+     ]
+    }
+   ],
+   "research": [
+    {
+     "label": "High Performance Computation with Small Satellites and Small Satellite Swarms for 3D Reconstruction",
+     "link": "https://www.researchgate.net/publication/341254626_High_Performance_Computation_with_Small_Satellites_and_Small_Satellite_Swarms_for_3D_Reconstruction",
+     "icon": []
+    },
+    {
+     "label": "Towards an Integrated GPU Accelerated SoC as a Flight Computer for Small Satellites",
+     "link": "https://www.researchgate.net/publication/333926430_Towards_an_Integrated_GPU_Accelerated_SoC_as_a_Flight_Computer_for_Small_Satellites",
+     "icon": []
+    },
+    {
+     "label": "A Near Real Time Space Based Computer Vision System for Accurate Terrain Mapping",
+     "link": "https://www.researchgate.net/publication/335401782_A_Near_Real_Time_Space_Based_Computer_Vision_System_for_Accurate_Terrain_Mapping",
+     "icon": []
+    }
+   ]
+  },
+  {
+   "title": "SSRL Swarm Net",
+   "subtitle": "Small Satellite Research Laboratory Swarm Network",
+   "image": "/images/documents/thumbnails/Adams-etal-Art_Gallery_w_Small_Sats-1.png",
+   "version": "0.1",
+   "license": "LGPLv3",
+   "licenseLink": "https://www.gnu.org/licenses/lgpl-3.0.en.html",
+   "description": "Proof-of-concept satellite swarm manager designed for Nvidia GPU SoCs on flat-sat prototypes.\nUses an IP stack to distribute agent state data over a multicast-capable network.\nTransfers data peer-to-peer.\nCompatible with POSIX-compliant systems.",
+   "binaries": [
+    {
+     "label": "in progress",
+     "link": "",
+     "icon": []
+    }
+   ],
+   "source": [
+    {
+     "label": "github source",
+     "link": "https://github.com/uga-ssrl/SSRLCV",
+     "icon": [
+      "github"
+     ]
+    }
+   ],
+   "documentation": [
+    {
+     "label": "SSRL Swarm Net Wiki",
+     "link": "",
+     "icon": []
+    },
+    {
+     "label": "Doxygen",
+     "link": "",
+     "icon": []
+    },
+    {
+     "label": "Examples",
+     "link": "",
+     "icon": []
+    }
+   ],
+   "research": [
+    {
+     "label": "High Performance Computation with Small Satellites and Small Satellite Swarms for 3D Reconstruction",
+     "link": "https://www.researchgate.net/publication/341254626_High_Performance_Computation_with_Small_Satellites_and_Small_Satellite_Swarms_for_3D_Reconstruction",
+     "icon": []
+    },
+    {
+     "label": "Towards an Integrated GPU Accelerated SoC as a Flight Computer for Small Satellites",
+     "link": "https://www.researchgate.net/publication/333926430_Towards_an_Integrated_GPU_Accelerated_SoC_as_a_Flight_Computer_for_Small_Satellites",
+     "icon": []
+    }
+   ]
+  }
+ ],
+ "partnersPage": {
+  "intro": "SSRL would not exist without the agencies, programs, and organizations that fund, host, and collaborate with us. Thank you."
+ },
+ "partners": [
+  {
+   "name": "NASA AMES",
+   "description": "We have a space act agreement with NASA Ames for testing our Cubesats.",
+   "image": "/images/logos/color-ames.png",
+   "link": "https://www.nasa.gov/ames"
+  },
+  {
+   "name": "NASA USIP",
+   "description": "Funding agency for the SPOC mission.",
+   "image": "/images/logos/nasa_logo.png",
+   "link": "https://ntrs.nasa.gov/citations/20190028944"
+  },
+  {
+   "name": "University Nanosat Program",
+   "description": "Project partner for the MOCI mission.",
+   "image": "/images/logos/unp_logo3.png",
+   "link": "http://prs.afrl.kirtland.af.mil/UNP/"
+  },
+  {
+   "name": "AFRL",
+   "description": "Funding Agency for MOCI.",
+   "image": "/images/logos/air_force_logo.png",
+   "link": "http://www.af.mil/About-Us/Fact-Sheets/Display/Article/104463/air-force-research-laboratory/"
+  },
+  {
+   "name": "Georgia Space Consortium",
+   "description": "Project Partner for the SPOC mission.",
+   "image": "/images/logos/GSGC_Logo.png",
+   "link": "https://gasgc.org/wp/"
+  },
+  {
+   "name": "Georgia Space Working Group",
+   "description": "SSRL works with the space working group to help with the overall vision of Georgias role in the aerospace community.",
+   "image": "/images/logos/GAlogo.aerospace.jpg",
+   "link": "http://www.georgia.org/business-resources/georgia-centers-of-innovation/center-innovation-aerospace/"
+  },
+  {
+   "name": "AGI",
+   "description": "provides software for students to use in course work.",
+   "image": "/images/logos/AGI_logo_Horiz.png",
+   "link": "https://www.agi.com/home"
+  },
+  {
+   "name": "Georgia Sea Grant",
+   "description": "Project partner with SPOC to help with insitu data collection on Sapelo Island.",
+   "image": "/images/logos/seagrant.png",
+   "link": "http://gacoast.uga.edu/"
+  },
+  {
+   "name": "Johns Hopkins APL",
+   "description": "SSRL is working with APL on advancing advanced processors in the space environment",
+   "image": "/images/logos/realjhapl.jpg",
+   "link": "https://www.jhuapl.edu/"
+  },
+  {
+   "name": "SpaceWorks",
+   "description": "SSRL is working with SpaceWorks in developing new and innovative space system solutions",
+   "image": "/images/logos/SpaceWorks.png",
+   "link": "https://www.spaceworks.aero/"
+  }
+ ],
+ "historyPage": {
+  "intro": "From a hackathon win in 2015 to launching satellites alongside NASA and the Air Force, here's how the Small Satellite Research Laboratory came to be."
+ },
+ "history": [
+  {
+   "date": "February 2015",
+   "title": "First UGA Hackathon Winners",
+   "text": "A team of UGA Students, lead by [Caleb Adams](http://calebadams.space), place first at Virgina Tech hacks and become the first team from UGA to win an MLH Hackathon. They designed and built a low cost remote operated telescope. Members of this team would later go on to begin the annual UGA Hackathon, UGA Hacks.",
+   "video": ""
+  },
+  {
+   "date": "March 2015",
+   "title": "Spacey Sciences LLC Founded",
+   "text": "The company Spacey Sciences LLC was formed out of the UGA Entrepreneurship program. The company consisted of [Caleb Adams](http://calebadams.space), Nicholas (Hollis) Neel, Kenny Cochran, and Ryan Babaie. The goal of the organization was to launch a small satellite into space. The plan was to fund this venture through a combiniation of smart-telescope sales and a kickstarter. The organization saw some early success with the development of [the Spacey Smart Telescope.](https://news.uga.edu/looking-to-space/) The company would go on to sell several prototype units before dissolution.",
+   "video": ""
+  },
+  {
+   "date": "May 2015",
+   "title": "Center for Geospatial Research meets with NASA Astronaut",
+   "text": "UGA Researchers and Faculty [Dr. Deepak Mishra](https://geography.uga.edu/directory/people/deepak-r-mishra) and [Dr. David Cotten](https://engineering.uga.edu/team_member/david-cotten/) met with meet with NASA Astronaut Mary Cleave about building a satellite for UGA.",
+   "video": ""
+  },
+  {
+   "date": "August 2015",
+   "title": "Partnership with the Center for Geospatial Research and Spacey Sciences LLC",
+   "text": "Students and faculty meet for the first time. The Spacey Sciences team, now consisting of over 18 students, presents initial plans to build a 1U cube-satellite to the researchers at the Center for Geospatial Research. The partnership evolves as two groups find common goals and begin to collaborate on NASA and Air Force Research Lab proposals.",
+   "video": ""
+  },
+  {
+   "date": "November 2015",
+   "title": "Submission of NASA and AFRL Proposals",
+   "text": "With guidance from faculty, the student team works hard to craft two proposals. In the end, two proposals are submitted - one to NASA and the other to the Air Force Research Lab.",
+   "video": ""
+  },
+  {
+   "date": "January 2016",
+   "title": "Air Force Research Lab Funding Won!",
+   "text": "The UGA team receives initial funding from the AFRL University Nanosat Program (UNP) for the Multi-view On-board Computational Imager (MOCI). This is initial funding - not for the launch - but for the design of the MOCI satellite. UGA is now a part of the AFRL's UNP Nanosat 9 (NS-9) program.",
+   "video": ""
+  },
+  {
+   "date": "April 2016",
+   "title": "NASA Funding is Won!",
+   "text": "The UGA team receives funding from NASA's Undergraduate Student Instrument Project (USIP) for the SPectral Ocean Color (SPOC) mission. The lab now has two missions to design.",
+   "video": ""
+  },
+  {
+   "date": "May 2016",
+   "title": "Official Founding of the Small Satellite Research Laboratory",
+   "text": "Spacey Sciences LLC dissolves in favor of becoming UGA SSRL, the Small Satellite Research Lab. The Faculty and Students join together into a united front. [Caleb Adams](http://calebadams.space), from Spacey Science, becomes Program Manager. [Dr. David Cotten](https://engineering.uga.edu/team_member/david-cotten/) becomes the Associate Director, Principal Investigator of the MOCI satellite, Co-Principal Investigator of the SPOC Satellite, and Lab Supervisor. [Dr. Deepak Mishra](https://geography.uga.edu/directory/people/deepak-r-mishra) becomes the Director and Principal Investigator of the SPOC Satellite.\n\nThe Faculty and Students are now on a united front and a lab-wide vision statement is created:\n\n> \"Our mission is to place UGA among the top spacefaring universties in the world and to give UGA a permanent presence in outerspace. We aim to teach students how to design, build, and operate spacecraft while providing our faculty with unique space-based data.\"",
+   "video": ""
+  },
+  {
+   "date": "May 2016",
+   "title": "Partnership with NASA Ames",
+   "text": "The UGA SSRL signs a Space Act agreement with the [NASA Ames Research Center](https://www.nasa.gov/ames). This allows the lab access to NASA resources and researchers.",
+   "video": ""
+  },
+  {
+   "date": "March 2017",
+   "title": "Lab Expansion",
+   "text": "The lab continues to grow as applicants are put through a rigorous 3-round techinal interview process. Progress on SPOC and MOCI continues and the organization grows to 50 students and 12 faculty.\n\nThe lab acquires official facilities which include a cleanroom and vacuum chamber.",
+   "video": ""
+  },
+  {
+   "date": "Year In Review 2016 - 2017",
+   "title": "Year In Review 2016 - 2017",
+   "text": "The SSRL releases a year in review video detailing the acomplishments of the organization within the year 2016 - 2017.",
+   "video": "https://www.youtube.com/watch?v=Li59YM0gapg"
+  },
+  {
+   "date": "January 2018",
+   "title": "MOCI wins UNP NS-9",
+   "text": "The UGA SSRL competed with 10 teams from across the country. These teams included the likes of MIT and UC Boulder. UGA won phase A funding, meaning the MOCI mission would fly! We were the first team to win on our first try and the first team to win without an aerospace program.\n\nTo learn more, see our year in review video below.",
+   "video": ""
+  },
+  {
+   "date": "October 2018",
+   "title": "Renewal of Partnership with NASA Ames",
+   "text": "The UGA SSRL renews its partnership with the [NASA Ames Research Center](https://www.nasa.gov/ames).",
+   "video": ""
+  },
+  {
+   "date": "Year In Review 2018 - mid 2019",
+   "title": "Year In Review 2018 - mid 2019",
+   "text": "The SSRL releases a year in review video detailing the acomplishments of the organization within the year 2018 - mid 2019.",
+   "video": "https://www.youtube.com/watch?v=BqykaGbbo8s"
+  },
+  {
+   "date": "2020",
+   "title": "SPOC Launches",
+   "text": "SPOC launches on October 2nd, 2020 from the NASA Wallops Flight Facility.",
+   "video": "https://www.youtube.com/watch?v=-ZDZ8wQPj24"
+  }
+ ],
+ "apply": {
+  "link": "https://qualtricsxmfclnmhypx.qualtrics.com/jfe/form/SV_0lG4uiQStsq3Vie"
+ },
+ "homeHero": {
+  "title": "Welcome to SSRL",
+  "buttonText": "NEW MERCH STORE!",
+  "buttonLink": "https://estore.uga.edu/C27063_ustores/web/store_main.jsp?STOREID=690&SINGLESTORE=true"
+ },
+ "homeMission": {
+  "title": "Mission & Vision",
+  "updated": "May 2026",
+  "mission": "The Small Satellite Research Lab (SSRL) at the University of Georgia is dedicated to “teaching, developing, and discovering” through hands-on student involvement in CubeSat technologies. In collaboration with private, state, and federal partners, SSRL advances workforce development in the aerospace industry by directly engaging students in every phase of CubeSat development. Students gain practical skills through hands-on experience in sensor design and integration, CNC milling, flight software development, ground station communications, research presentations, and grant proposal development. SSRL demonstrates how small satellite systems can make large scientific discoveries while nurturing the next generation of space scientists, engineers, and aerospace leaders.",
+  "vision": "Our broad vision is the development of nimble CubeSat bus and communication platforms to address Earth observation and onboard processing of sensor data in near real time. Our vision broadens as the technological capabilities of the CubeSat platform advance."
+ },
+ "homeAbout": {
+  "title": "Who We Are",
+  "text": "SSRL is developing and launching new and innovative technologies into space by utilizing the CubeSat platform, a small-scale satellite that is designed for rapid iteration and development. The lab is currently driving technological innovation at UGA through the building of 2 satellites, funded by the Air Force and NASA. The UGA SSRL was founded in 2016, primarily as an avenue for undergraduates to design, build, and test space-ready components. Over the past three years, the SSRL has steadily increased the reach of its research, student involvement, and community enrichment."
+ },
+ "homeStats": {
+  "stats": [
+   {
+    "value": 300,
+    "suffix": "+",
+    "label": "Undergraduate lab members since 2016"
+   },
+   {
+    "value": 16,
+    "suffix": "",
+    "label": "High school interns"
+   },
+   {
+    "value": 150,
+    "suffix": "+",
+    "label": "Jobs and internships secured"
+   },
+   {
+    "value": 1500,
+    "suffix": "+",
+    "label": "K–12 students reached"
+   },
+   {
+    "value": 100,
+    "suffix": "+",
+    "label": "Papers, posters, and presentations"
+   }
+  ]
+ },
+ "homeCubesat": {
+  "title": "The CubeSat Platform",
+  "text": "The CubeSat is a new standard that allows students to access space like never before. These are a class of small satellites composed of modular units 10cm x 10cm x 10cm in size, with a maximum mass of 1.33kg."
+ },
+ "homeAnatomy": {
+  "title": "Anatomy of a CubeSat",
+  "steps": [
+   {
+    "title": "Fully Assembled CubeSat",
+    "text": "Use the arrows to disassemble the unit in stages."
+   },
+   {
+    "title": "Solar Panels",
+    "text": "Like any other space craft, a CubeSat needs energy to survive. Solar panels provide the satellite with energy so that it can power its systems. Solar panels are the standard of power generation in Low Earth Orbit."
+   },
+   {
+    "title": "The Frame",
+    "text": "The frame of the CubeSat holds the parts of the satellite in place like the payloads and core avionics. The frame also helps dissipate excess heat while the satellite is in orbit. When the satellite is launched, the frame helps ensure that all of the parts stay in place and the system is structurally stable."
+   },
+   {
+    "title": "ADCS",
+    "text": "The ADCS is the satellite's Attitude Determination and Control System. This is what lets the CubeSat move around and reorient itself in space. While not all CubeSat missions require an ADCS, most missions that require some level of precision will."
+   },
+   {
+    "title": "The Payload",
+    "text": "The payload of the CubeSat is the instrument that gathers the primary scientific data in orbit. Every mission has a different payload, so here we have an example camera payload. This system could image the Earth in fine detail from Low Earth Orbit."
+   },
+   {
+    "title": "The Computer",
+    "text": "At the heart of the CubeSat is the computer, but don't let its size fool you. Though it may be small, it can be more powerful than the Apollo moon mission's flight computers. Thanks to smart phones, we are able to cram more computational power into a small space than ever before. In some cases, these boards can even run a Linux kernel. Our lab focuses on making these computers stronger and better suited for the space environment."
+   }
+  ]
+ },
+ "homeJoin": {
+  "title": "Join Us",
+  "text": "If you are a student with an interest in spacecraft, why don't you join us?",
+  "buttonText": "Apply to the Lab"
+ }
+}

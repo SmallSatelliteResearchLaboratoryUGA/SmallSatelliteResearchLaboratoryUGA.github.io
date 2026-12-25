@@ -37,6 +37,11 @@ jobs:
           DASHBOARD_CLIENT_SECRET: ${{ secrets.DASHBOARD_CLIENT_SECRET }}
         run: node scripts/fetch-directory.mjs
       - run: npm run build
+      # Stopping here keeps the live site as it was, instead of publishing a broken one.
+      - name: Check the size (GitHub Pages allows 1 GB)
+        run: |
+          du -sm out
+          test "$(du -sm out | cut -f1)" -lt 1000
 
       - uses: actions/upload-pages-artifact@v3
         with:
