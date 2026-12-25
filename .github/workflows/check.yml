@@ -1,0 +1,32 @@
+# Builds other branches with the real member list, without publishing anything.
+name: Check build
+
+on:
+  push:
+    branches-ignore: [development, master]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+      - name: Download the member list
+        env:
+          DASHBOARD_CLIENT_ID: ${{ secrets.DASHBOARD_CLIENT_ID }}
+          DASHBOARD_CLIENT_SECRET: ${{ secrets.DASHBOARD_CLIENT_SECRET }}
+        run: node scripts/fetch-directory.mjs
+      - run: npm run build
+      - name: Check the size (GitHub Pages allows 1 GB)
+        run: |
+          du -sm out
+          test "$(du -sm out | cut -f1)" -lt 1000

@@ -1,38 +1,15 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import SectionDivider from "@/app/components/home/SectionDivider";
-
-interface Member {
-  name: string;
-  img: string;
-  role: string;
-  link?: string;
-}
-
-interface AlumniData {
-  year: string;
-  name: string;
-  img: string;
-  role: string;
-  link?: string;
-}
-
-interface AlumniEntry {
-  year: string;
-  member: Member;
-}
+import { photoUrl, useDirectory, type Member } from "@/lib/use-directory";
 
 function ProfileCard({ member }: { member: Member }) {
-  const imgSrc = member.img
-    ? `/images/SSRLProfiles/${member.img}`
-    : "/images/SSRLProfiles/default.png";
-
   const card = (
     <div className="group flex flex-col items-center text-center w-[180px] p-4 rounded-2xl border border-white/25 bg-white/[0.10] hover:border-[rgba(255,45,92,0.55)] hover:bg-white/[0.14] transition duration-300">
       <div className="mb-3">
         <img
-          src={imgSrc}
+          src={photoUrl(member)}
           alt={member.name}
           className="h-[120px] w-[120px] rounded-full object-cover object-top border border-white/20 transition duration-300"
         />
@@ -64,37 +41,14 @@ function ProfileCard({ member }: { member: Member }) {
 }
 
 export default function AlumniPage() {
-  const [alumni, setAlumni] = useState<AlumniEntry[]>([]);
-  const [years, setYears] = useState<string[]>([]);
+  const { directory, failed } = useDirectory();
   const [filter, setFilter] = useState("Everyone");
 
-  useEffect(() => {
-    fetch("/json/team.json")
-      .then((res) => res.json())
-      .then((data) => {
-        const alumniList = data.team.alumni as AlumniData[];
-        if (alumniList && Array.isArray(alumniList)) {
-          const entries: AlumniEntry[] = alumniList.map((a) => ({
-            year: a.year,
-            member: {
-              name: a.name,
-              img: a.img,
-              role: a.role,
-              link: a.link,
-            },
-          }));
-          setAlumni(entries);
-
-          const uniqueYears = Array.from(
-            new Set(alumniList.map((a) => a.year))
-          ).sort((a, b) => parseInt(b) - parseInt(a));
-          setYears(uniqueYears);
-        }
-      });
-  }, []);
-
-  const filtered =
-    filter === "Everyone" ? alumni : alumni.filter((a) => a.year === filter);
+  const alumni = directory?.alumni ?? [];
+  const years = alumni.map((group) => String(group.year)); // newest first
+  const filtered = alumni
+    .filter((group) => filter === "Everyone" || filter === String(group.year))
+    .flatMap((group) => group.people.map((member) => ({ year: group.year, member })));
 
   return (
     <div className="bg-[#050508] text-white overflow-x-clip">
@@ -156,13 +110,17 @@ export default function AlumniPage() {
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-10">
               {filtered.length === 0 ? (
                 <p className="text-center text-white/60 py-4">
-                  No alumni listed for this year.
+                  {failed
+                    ? "The alumni list couldn't be loaded. Please try again later."
+                    : directory
+                      ? "No alumni listed for this year."
+                      : "Loading alumni…"}
                 </p>
               ) : (
                 <div className="flex justify-center flex-wrap gap-4">
-                  {filtered.map((a) => (
+                  {filtered.map((a, i) => (
                     <ProfileCard
-                      key={`${a.year}-${a.member.name}`}
+                      key={`${a.year}-${a.member.name}-${i}`}
                       member={a.member}
                     />
                   ))}

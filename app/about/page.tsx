@@ -1,41 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import FadeInSection from "@/app/components/home/FadeInSection";
 import SectionDivider from "@/app/components/home/SectionDivider";
-
-interface Member {
-  name: string;
-  img: string;
-  role: string;
-  major?: string;
-  bio?: string;
-  link?: string;
-  id?: string;
-}
-
-interface TeamData {
-  principleinvestigators: Member[];
-  labmanagers: Member[];
-  memeSat: Member[];
-  memeSatMembers: Member[];
-  moci: Member[];
-  mociMembers: Member[];
-  cosmo: Member[];
-  cosmoMembers: Member[];
-  labops: Member[];
-  labopsMembers: Member[];
-  rnd: Member[];
-  rndMembers: Member[];
-  dataTeam: Member[];
-  dataMembers: Member[];
-  LEARNSatTeam: Member[];
-  LEARNSatMembers: Member[];
-  interns: Member[];
-  graduatestudents: Member[];
-  associatedfaculty: Member[];
-}
+import { photoUrl, useDirectory, type Member } from "@/lib/use-directory";
 
 function ProfileCard({
   member,
@@ -44,10 +13,6 @@ function ProfileCard({
   member: Member;
   size?: "sm" | "md" | "lg";
 }) {
-  const imgSrc = member.img
-    ? `/images/SSRLProfiles/${member.img}`
-    : "/images/SSRLProfiles/default.png";
-
   const dims =
     size === "lg"
       ? { wrap: "w-[200px]", img: "h-[160px] w-[160px]" }
@@ -64,7 +29,7 @@ function ProfileCard({
     >
       <div className="mb-3">
         <img
-          src={imgSrc}
+          src={photoUrl(member)}
           alt={member.name}
           className={`${dims.img} rounded-full object-cover object-top border border-white/20 transition duration-300`}
         />
@@ -93,63 +58,23 @@ function ProfileCard({
   return card;
 }
 
-interface TabDef {
-  label: string;
-  leaderKey?: keyof TeamData;
-  memberKey: keyof TeamData;
-  leadersAsExtra?: boolean;
-}
-
-const tabs: TabDef[] = [
-  { label: "MEMESat-1", leaderKey: "memeSat", memberKey: "memeSatMembers" },
-  { label: "MOCI", leaderKey: "moci", memberKey: "mociMembers" },
-  { label: "COSMO", leaderKey: "cosmo", memberKey: "cosmoMembers" },
-  { label: "Lab Operations", leaderKey: "labops", memberKey: "labopsMembers" },
-  {
-    label: "Research & Development",
-    leaderKey: "rnd",
-    memberKey: "rndMembers",
-  },
-  { label: "Data Team", leaderKey: "dataTeam", memberKey: "dataMembers" },
-  {
-    label: "LearnSat",
-    leaderKey: "LEARNSatTeam",
-    memberKey: "LEARNSatMembers",
-  },
-  { label: "Interns", memberKey: "interns" },
-  { label: "Graduate Students", memberKey: "graduatestudents" },
-  { label: "Faculty Investigators", memberKey: "associatedfaculty" },
-];
-
 function MemberGrid({ members }: { members: Member[] }) {
   if (members.length === 0) {
     return <p className="text-white/60 text-center py-4">No members listed.</p>;
   }
   return (
     <div className="flex justify-center flex-wrap gap-4">
-      {members.map((m) => (
-        <ProfileCard key={m.name + m.role} member={m} />
+      {members.map((m, i) => (
+        <ProfileCard key={`${m.name}-${i}`} member={m} />
       ))}
     </div>
   );
 }
 
 export default function AboutPage() {
-  const [team, setTeam] = useState<TeamData | null>(null);
+  const { directory, failed } = useDirectory();
   const [activeTab, setActiveTab] = useState(0);
-
-  useEffect(() => {
-    fetch("/json/team.json")
-      .then((res) => res.json())
-      .then((data) => setTeam(data.team));
-  }, []);
-
-  const currentTab = tabs[activeTab];
-  const leaders =
-    team && currentTab.leaderKey
-      ? (team[currentTab.leaderKey] as Member[])
-      : [];
-  const members = team ? (team[currentTab.memberKey] as Member[]) : [];
+  const team = directory?.teams[activeTab];
 
   return (
     <div className="bg-[#050508] text-white overflow-x-clip">
@@ -257,26 +182,21 @@ export default function AboutPage() {
               Leadership
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
-                <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
-                  Principal Investigator
-                </h3>
-                <div className="flex justify-center flex-wrap gap-4">
-                  {team?.principleinvestigators.map((m) => (
-                    <ProfileCard key={m.name} member={m} size="lg" />
-                  ))}
+              {directory?.leadership.map((group) => (
+                <div
+                  key={group.name}
+                  className="rounded-2xl border border-white/10 bg-white/[0.03] p-8"
+                >
+                  <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
+                    {group.name}
+                  </h3>
+                  <div className="flex justify-center flex-wrap gap-4">
+                    {group.members.map((m, i) => (
+                      <ProfileCard key={`${m.name}-${i}`} member={m} size="lg" />
+                    ))}
+                  </div>
                 </div>
-              </div>
-              <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
-                <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
-                  Lab Manager
-                </h3>
-                <div className="flex justify-center flex-wrap gap-4">
-                  {team?.labmanagers.map((m) => (
-                    <ProfileCard key={m.name} member={m} size="lg" />
-                  ))}
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </section>
@@ -297,11 +217,11 @@ export default function AboutPage() {
 
             {/* Tab pills */}
             <div className="flex flex-wrap justify-center gap-2 mb-10">
-              {tabs.map((tab, i) => {
+              {directory?.teams.map((tab, i) => {
                 const active = i === activeTab;
                 return (
                   <button
-                    key={tab.label}
+                    key={tab.name}
                     onClick={() => setActiveTab(i)}
                     className={`cursor-pointer px-4 py-2 text-sm md:text-base rounded-full border transition ${
                       active
@@ -309,7 +229,7 @@ export default function AboutPage() {
                         : "bg-white/[0.04] border-white/15 text-white/85 hover:border-[rgba(255,45,92,0.5)] hover:text-white"
                     }`}
                   >
-                    {tab.label}
+                    {tab.name}
                   </button>
                 );
               })}
@@ -319,23 +239,29 @@ export default function AboutPage() {
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 md:p-10">
               {team ? (
                 <>
-                  {leaders.length > 0 && (
+                  {team.leads.length > 0 && (
                     <>
                       <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
                         Leadership
                       </h3>
-                      <MemberGrid members={leaders} />
+                      <MemberGrid members={team.leads} />
                       <div className="h-px bg-white/10 my-8" />
                       <h3 className="text-sm italic tracking-wide text-[#ff2d5c] [text-shadow:0_0_10px_rgba(255,45,92,0.6)] text-center mb-6">
                         Members
                       </h3>
-                      <MemberGrid members={members} />
+                      <MemberGrid members={team.members} />
                     </>
                   )}
-                  {leaders.length === 0 && <MemberGrid members={members} />}
+                  {team.leads.length === 0 && (
+                    <MemberGrid members={team.members} />
+                  )}
                 </>
               ) : (
-                <p className="text-center text-white/60">Loading team…</p>
+                <p className="text-center text-white/60">
+                  {failed
+                    ? "The team list couldn't be loaded. Please try again later."
+                    : "Loading team…"}
+                </p>
               )}
             </div>
           </div>

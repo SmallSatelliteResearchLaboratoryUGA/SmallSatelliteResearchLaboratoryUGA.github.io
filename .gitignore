@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# member list and photos, downloaded by scripts/fetch-directory.mjs
+/public/json/directory.json
+/public/images/members/
